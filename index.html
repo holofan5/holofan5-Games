@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>holofan5 Games 公式サイト</title>
+<meta name="claude:search" content="holofan5 Games の公式サイト。声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロットの5作品を、キービジュアルのスライダー、ニュース、作品一覧と詳細、よくある質問でまとめたゲームレーベルのポータルページ。黒いステージに各作品のキービジュアルが並ぶ、ゲーム会社の公式サイト風のデザイン。">
+<meta name="description" content="holofan5 Games の公式サイト。声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロット。スマホとパソコンのブラウザで、無料・登録なしですぐに遊べるゲームを公開しています。">
+<meta name="theme-color" content="#0b0b12">
+<!-- 公開URL：https://holofan5.github.io/ （公開先を変えたら canonical と og:url・og:image の3か所を書き換えてください） -->
+<link rel="canonical" href="https://holofan5.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="holofan5 Games">
+<meta property="og:title" content="holofan5 Games 公式サイト">
+<meta property="og:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。声優ガチャ／雀役ガチャ／声優人生スロット／漫才人生スロット／映画制作人生スロット">
+<meta property="og:url" content="https://holofan5.github.io/">
+<meta property="og:image" content="https://holofan5.github.io/img/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="holofan5 Games 公式サイト">
+<meta name="twitter:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。">
+<meta name="twitter:image" content="https://holofan5.github.io/img/ogp.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game label's official site, confident and polished like a real publisher
+   IDEA the game-centre slot machine: the brand mark is a reel window showing 5, the key visuals line up like a reel of titles
+   PICTURE the key-visual carousel of the five real titles on a black stage, centre slide large, neighbours peeking
+   COLOUR stage black #0b0b12, white and warm grey bands, holo red #e8173c, each title's own glow colour
+   TYPE Dela Gothic One + Zen Kaku Gothic New
+   LAYOUT laptop: header, stage with carousel, caption and thumbnails, then bands; phone: same order stacked, slide at 86% width */
+:root{color-scheme:light;--bg:#fff;--bg2:#f4f3f0;--ink:#121218;--mute:#5b5b67;--line:#e3e1dc;--red:#e8173c;--red2:#c70f30;--stage:#0b0b12;--stage2:#15151f;--disp:"Dela Gothic One","Hiragino Kaku Gothic StdN","Yu Gothic",sans-serif;--txt:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",system-ui,sans-serif}
+@property --gc{syntax:"<color>";inherits:true;initial-value:#5b3fc4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--txt);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(56px,7vw,104px)}
+.ext{width:.85em;height:.85em;vertical-align:-.05em;margin-left:.3em;flex:none}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:rgba(11,11,18,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.hd .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo svg{width:34px;height:34px}
+.logo b{font:400 21px/1 var(--disp);letter-spacing:.01em}
+.logo small{font:700 11px/1 var(--txt);color:#c9c9d6;display:block;margin-top:4px}
+.gnav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.gnav a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:8px;white-space:nowrap}
+.gnav a:hover{background:rgba(255,255,255,.08)}
+.gnav a.cta{background:var(--red);margin-left:8px;padding-inline:18px}
+.gnav a.cta:hover{background:var(--red2)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;border-radius:8px;place-items:center}
+.burger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;box-shadow:0 -7px 0 #fff,0 7px 0 #fff;transition:.25s}
+.burger[aria-expanded=true] span{box-shadow:none;transform:rotate(45deg)}
+.burger[aria-expanded=true] span::after{content:"";display:block;width:22px;height:2px;background:#fff;transform:rotate(-90deg)}
+@media(max-width:1080px){
+.burger{display:grid}
+.gnav{position:fixed;inset:64px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--stage);padding:8px max(4vw,16px) 24px;border-bottom:1px solid rgba(255,255,255,.1);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.2s}
+.gnav.open{transform:none;opacity:1;visibility:visible}
+.gnav a{padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0;font-size:16px}
+.gnav a.cta{margin:16px 0 0;text-align:center;border-radius:10px;border:0}
+}
+
+/* hero */
+.hero{--sw:min(1040px,80vw,max(600px,calc((100vh - 420px)*1.905)));position:relative;background:var(--stage);color:#fff;overflow:hidden;padding-bottom:28px;--gc:#5b3fc4;transition:--gc .9s}
+.hw{position:relative;z-index:1;width:var(--sw);margin-inline:auto}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 75% at 50% 22%,color-mix(in srgb,var(--gc) 70%,transparent),transparent 72%),radial-gradient(40% 50% at 50% 110%,rgba(232,23,60,.18),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 64px);mask-image:linear-gradient(#000,transparent 85%);-webkit-mask-image:linear-gradient(#000,transparent 85%);pointer-events:none}
+.kv{position:relative;z-index:1;display:flex;gap:clamp(10px,2vw,24px);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:clamp(20px,3vw,36px) calc(50% - var(--sw)/2 + 12px) 6px;scrollbar-width:none}
+.kv::-webkit-scrollbar{display:none}
+.kv:focus-visible{outline-offset:-3px}
+.slide{position:relative;flex:0 0 var(--sw);scroll-snap-align:center;border-radius:clamp(10px,1.4vw,18px);overflow:hidden;aspect-ratio:1200/630;background:#000;transform:scale(.9);opacity:.4;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.12)}
+.slide.on{transform:none;opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide .new{position:absolute;left:14px;top:14px;background:var(--red);color:#fff;font:400 14px/1 var(--disp);padding:8px 12px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.arrow{position:absolute;z-index:2;top:calc(clamp(20px,3vw,36px) + var(--sw)*.2625 - 26px);width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(11,11,18,.6);backdrop-filter:blur(6px);display:grid;place-items:center;transition:background .2s}
+.arrow:hover{background:var(--red);border-color:var(--red)}
+.arrow svg{width:20px;height:20px}
+.prev{left:max(12px,calc(50% - var(--sw)/2 - 76px))}
+.next{right:max(12px,calc(50% - var(--sw)/2 - 76px))}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px 32px;margin-top:22px;min-height:118px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;font-size:13px;font-weight:700}
+.tag{border:1px solid currentColor;border-radius:4px;padding:2px 8px;line-height:1.5;white-space:nowrap}
+.tag.red{background:var(--red);border-color:var(--red);color:#fff}
+.tag.dim{color:#c3c3d0;border-color:rgba(255,255,255,.3)}
+.cap h2{margin:0;font:400 clamp(26px,3.4vw,40px)/1.15 var(--disp);text-wrap:balance}
+h2,h3,.cap p.c,.db .c{word-break:auto-phrase}
+.cap p.c{margin:8px 0 0;color:#dcdce6;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:900;font-size:16px;text-decoration:none;border:2px solid transparent;white-space:nowrap;transition:background .2s,color .2s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 8px 24px rgba(232,23,60,.35)}
+.btn.red:hover{background:var(--red2)}
+.btn.line{border-color:rgba(255,255,255,.55);color:#fff;background:none}
+@media(hover:hover){.btn.line:hover{background:#fff;color:var(--stage)}}
+.btn.ink{border-color:var(--ink);color:var(--ink);background:none}
+@media(hover:hover){.btn.ink:hover{background:var(--ink);color:#fff}}
+.btn svg.play{width:14px;height:14px}
+.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.2vw,14px);margin-top:22px}
+.th{all:unset;cursor:pointer;display:block;border-radius:10px}
+.th:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.th img{aspect-ratio:1200/630;object-fit:cover;width:100%;border-radius:8px;opacity:.5;transition:opacity .3s;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.th:hover img,.th[aria-selected=true] img{opacity:1}
+.th span{display:block;font-size:13px;font-weight:700;margin-top:8px;color:#c9c9d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.th[aria-selected=true] span{color:#fff}
+.bar{display:block;height:3px;margin-top:8px;background:rgba(255,255,255,.16);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left}
+@media(max-width:700px){.cap{grid-template-columns:minmax(0,1fr);min-height:0}.btns .btn{flex:1}.arrow{display:none}}
+@media(max-width:600px){.hero{--sw:86vw}.th span{display:none}.thumbs{gap:6px;margin-top:18px}.th img{border-radius:5px}.cap{margin-top:16px}}
+
+/* ticker */
+.tick{background:var(--bg2);border-bottom:1px solid var(--line)}
+.tick a{display:flex;align-items:center;gap:16px;min-height:60px;text-decoration:none;font-weight:700}
+.tick b{font:400 14px/1 var(--disp);color:var(--red);flex:none}
+.tick time{color:var(--mute);font-variant-numeric:tabular-nums;flex:none}
+.tick span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tick a:hover span{text-decoration:underline}
+
+/* section heads */
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:clamp(24px,3vw,40px)}
+.sh h2{margin:0;font:400 clamp(38px,5vw,58px)/1 var(--disp);letter-spacing:-.01em}
+.sh p{margin:0;font-weight:700;color:var(--mute)}
+.sh .r{margin-left:auto}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-weight:700;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* news */
+.news{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.news li{border-bottom:1px solid var(--line)}
+.news li[hidden]{display:none}
+.news summary{list-style:none;display:grid;grid-template-columns:max-content 7.5em minmax(0,1fr) 24px;align-items:center;gap:8px 20px;padding:20px 4px;cursor:pointer}
+.news summary::-webkit-details-marker{display:none}
+.news summary:hover .tt{color:var(--red2)}
+.news time{font-weight:700;font-variant-numeric:tabular-nums;color:var(--mute)}
+.cat{justify-self:start;font-size:12px;font-weight:900;padding:3px 10px;border-radius:4px;white-space:nowrap;background:var(--bg2)}
+.cat.k-new{background:var(--red);color:#fff}
+.cat.k-up{background:#1f5bd8;color:#fff}
+.cat.k-info{background:var(--ink);color:#fff}
+.tt{font-weight:700;transition:color .2s}
+.chev{width:20px;height:20px;transition:transform .25s;color:var(--mute)}
+details[open] .chev{transform:rotate(180deg)}
+.nb{padding:0 4px 24px}
+.nb p{margin:0 0 12px;max-width:70ch}
+.nb a{font-weight:700;color:var(--red2)}
+.more{display:flex;justify-content:center;margin-top:32px}
+.more[hidden]{display:none}
+@media(max-width:700px){.news summary{grid-template-columns:auto minmax(0,1fr) 20px;padding:16px 0}.news .tt{grid-column:1/3}.news .chev{grid-row:1/3;grid-column:3}.nb{padding:0 0 20px}}
+
+/* games */
+.games-band{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.game{background:var(--bg);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line),0 10px 30px rgba(18,18,24,.06);transition:transform .25s,box-shadow .25s}
+@media(hover:hover){.game:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 18px 40px rgba(18,18,24,.12)}}
+.game[hidden]{display:none}
+.gimg{position:relative;display:block;aspect-ratio:1200/630;overflow:hidden;background:#000}
+.gimg img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+@media(hover:hover){.game:hover .gimg .main{transform:scale(1.03)}}
+.gimg .bk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(28px) brightness(.5);transform:scale(1.2)}
+.gimg .new{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font:400 13px/1 var(--disp);padding:7px 10px;border-radius:5px}
+.gb{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.gb .tags{margin:0;color:var(--mute)}
+.gb .tag{color:var(--ink);border-color:var(--line);background:var(--bg2)}
+.gb h3{margin:0;font:400 clamp(22px,2.4vw,28px)/1.2 var(--disp)}
+.gb h3 small{display:block;font:700 13px/1.4 var(--txt);color:var(--mute);margin-top:6px}
+.gb p{margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:4px 0 0;padding:12px 0 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.meta div{display:flex;gap:6px}
+.meta dt{font-weight:700}
+.meta dd{margin:0;color:var(--ink);white-space:nowrap}
+.gb .btns{margin-top:auto;padding-top:8px}
+.gb .btn{min-height:48px;padding-inline:22px;font-size:15px}
+.game.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.game.feat .gimg{aspect-ratio:auto;min-height:100%;display:grid;place-items:center}
+.game.feat .gimg .main{position:relative;height:auto;aspect-ratio:1200/630;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.game.feat .gb{padding:clamp(24px,3vw,40px);justify-content:center}
+.game.feat h3{font-size:clamp(23px,3vw,38px)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0;container-type:inline-size}
+.stats div{background:var(--bg2);border-radius:10px;padding:10px 12px}
+.stats b{display:block;font:400 16px/1.2 var(--disp);font-size:clamp(14px,calc(5.5cqi - 5px),22px);white-space:nowrap}
+.stats b small{font-size:.62em;margin-inline:.06em}
+.stats span{display:block;font-size:13px;color:var(--mute);line-height:1.4;margin-top:4px}
+@media(max-width:1080px){.game.feat{grid-template-columns:minmax(0,1fr)}.game.feat .gimg{aspect-ratio:1200/630;display:block}.game.feat .gimg .bk{display:none}.game.feat .gimg .main{height:100%;box-shadow:none}}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.gb{padding:18px 18px 20px}.gb .btn{flex:1}}
+
+/* series */
+.series{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.ser h3{margin:0 0 6px;font:400 26px/1.25 var(--disp);display:flex;align-items:center;gap:12px}
+.ser h3 svg{width:40px;height:40px;flex:none}
+.ser>p{margin:0 0 18px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink);white-space:nowrap}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td a{font-weight:700;text-decoration:none}
+td a:hover{color:var(--red2);text-decoration:underline}
+@media(max-width:1100px){.series{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px;flex:none}.stack td:first-child{font-size:16px}.stack td:first-child::before{content:none}}
+
+/* about */
+.about{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.about::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(255,255,255,.06) 0 14px,transparent 14px 28px);pointer-events:none}
+.about .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about .sh p{color:rgba(255,255,255,.85)}
+.about h3{margin:0 0 16px;font:400 clamp(26px,3.2vw,38px)/1.3 var(--disp);text-wrap:balance}
+.about p.lead{margin:0 0 28px;font-size:17px;max-width:36em}
+.pill{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pill li{background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:14px 12px;text-align:center;font-weight:900;font-size:15px;line-height:1.4}
+.pill svg{width:30px;height:30px;display:block;margin:0 auto 8px}
+.machine{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(60,0,10,.45))}
+@media(max-width:900px){.about .wrap{grid-template-columns:minmax(0,1fr)}.machine{max-width:520px;margin:0 auto}}
+@media(max-width:420px){.pill{grid-template-columns:minmax(0,1fr)}.pill li{display:flex;align-items:center;gap:12px;text-align:left}.pill svg{margin:0}}
+
+/* faq + env */
+.faq-band{background:var(--bg2)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.faq{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;gap:14px;align-items:flex-start;padding:18px 4px;font-weight:700;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";font:400 18px/1.4 var(--disp);color:var(--red);flex:none}
+.faq summary .chev{margin-left:auto;flex:none;margin-top:4px}
+.faq .a{display:flex;gap:14px;padding:0 4px 20px}
+.faq .a::before{content:"A";font:400 18px/1.5 var(--disp);color:var(--mute);flex:none}
+.faq .a p{margin:0}
+.env{background:var(--bg);border-radius:16px;padding:24px;box-shadow:0 1px 0 var(--line)}
+.env h3{margin:0 0 12px;font:400 22px/1.3 var(--disp)}
+.env p{font-size:14px;color:var(--mute);margin:14px 0 0}
+@media(max-width:900px){.faq-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,4vw,56px);align-items:start}
+.contact p{margin:0 0 20px}
+.issues{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.issues a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+.issues a span{color:var(--mute);font-weight:500;font-size:14px;white-space:nowrap}
+.issues a:hover{color:var(--red2)}
+@media(max-width:900px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+.ft{background:var(--stage);color:#c9c9d6;padding-block:56px 32px;font-size:14px}
+.ft .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+.ft .logo{color:#fff;margin-bottom:14px}
+.ft h4{margin:0 0 12px;color:#fff;font-size:14px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ft a,.ft button.lk{color:#c9c9d6;text-decoration:none;background:none;border:0;padding:0;font-size:14px;text-align:left}
+.ft a:hover,.ft button.lk:hover{color:#fff;text-decoration:underline}
+.ft .copy{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13px}
+@media(max-width:900px){.ft .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .cols>div:first-child{grid-column:1/-1}}
+.top{position:fixed;right:16px;bottom:16px;z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;visibility:hidden;transition:.25s}
+.top.show{opacity:1;visibility:visible}
+.top svg{width:20px;height:20px}
+
+/* dialogs */
+dialog{width:min(980px,calc(100% - 32px));max-height:calc(100% - 32px);padding:0;border:0;border-radius:18px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog:focus{outline:none}
+dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
+.x{position:sticky;top:12px;float:right;margin:12px 12px -56px 0;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(11,11,18,.75);color:#fff;display:grid;place-items:center}
+.x svg{width:18px;height:18px}
+.dk{aspect-ratio:1200/630;background:#000}
+.dk img{width:100%;height:100%;object-fit:cover}
+.db{padding:clamp(20px,3.5vw,40px)}
+.db h2{margin:0;font:400 clamp(28px,3.6vw,42px)/1.15 var(--disp)}
+.db h2 small{display:block;font:700 14px/1.4 var(--txt);color:var(--mute);margin-top:8px}
+.db .tags{color:var(--mute)}
+.db .tag{color:var(--ink);border-color:var(--line);background:var(--bg2)}
+.db .c{font:700 18px/1.6 var(--txt);margin:18px 0 8px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:24px}
+@media(max-width:860px){.dgrid{grid-template-columns:minmax(0,1fr)}.shots{max-width:560px}}
+.feat-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.feat-list li{display:flex;gap:10px;line-height:1.6}
+.feat-list svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--red)}
+.shots{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:12px;align-items:start;margin-top:28px}
+.shots figure{margin:0}
+.shots img{border-radius:10px;box-shadow:0 0 0 1px var(--line),0 10px 24px rgba(0,0,0,.12);background:#000}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.dfoot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.dfoot .note{flex:1 1 260px;margin:0;font-size:13px;color:var(--mute)}
+.dfoot code{font-size:13px;overflow-wrap:anywhere}
+.doc .db h3{font-size:17px;margin:24px 0 6px}
+.doc .db p,.doc .db li{font-size:15px}
+.doc .db ul{padding-left:1.2em}
+@media(max-width:700px){dialog{width:100%;max-width:100%;max-height:100%;height:100%;border-radius:0}.x{position:fixed;top:12px;right:12px;margin:0;float:none}.dfoot{flex-direction:column;align-items:stretch}.dfoot .btn{width:100%}.dfoot .note{flex:none}}
+@media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr);gap:6px}.stats div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 14px}.stats b{order:2;font-size:22px;flex:none}.stats span{margin:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#e8173c"/><rect x="11" y="11" width="42" height="42" rx="9" fill="#fff"/><rect x="11" y="11" width="42" height="9" rx="4" fill="#000" opacity=".12"/><rect x="11" y="44" width="42" height="9" rx="4" fill="#000" opacity=".12"/><path d="M41 17H25l-2 15c2.2-1.6 4.6-2.4 7.4-2.4 4.4 0 6.6 2.2 6.6 5.6 0 3.6-2.6 5.8-6.6 5.8-3.2 0-5.6-1.2-7.4-3.2l-2.8 4.6c2.6 2.6 6.2 4 10.6 4 7.6 0 12.6-4.4 12.6-11.4 0-6.4-4.4-10.4-10.6-10.4-1.6 0-3 .2-4.2.6l.6-4.6H41z" fill="#0b0b12"/></symbol>
+ <symbol id="i-ext" viewBox="0 0 16 16"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-chev" viewBox="0 0 20 20"><path d="m5 8 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-play" viewBox="0 0 14 14"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></symbol>
+ <symbol id="i-check" viewBox="0 0 18 18"><circle cx="9" cy="9" r="8.2" fill="currentColor" opacity=".12"/><path d="m5 9.2 2.6 2.6L13 6.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="hd">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="holofan5 Games トップへ"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>holofan5</b><small>GAMES</small></span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span></button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー">
+   <a href="#news">ニュース</a>
+   <a href="#games">ゲーム</a>
+   <a href="#series">シリーズ</a>
+   <a href="#about">スタジオ</a>
+   <a href="#faq">よくある質問</a>
+   <a href="#contact">お問い合わせ</a>
+   <a class="cta" href="#games">ゲームで遊ぶ</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="top" aria-label="注目のゲーム">
+ <div class="kv" id="kv" tabindex="0" aria-roledescription="カルーセル" aria-label="キービジュアル"></div>
+ <button class="arrow prev" id="prev" aria-label="前の作品"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+ <button class="arrow next" id="next" aria-label="次の作品"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+ <div class="hw">
+  <div class="cap">
+   <div id="capTxt"><p class="tags" id="capTags"></p><h2 id="capTitle">映画制作人生スロット</h2><p class="c" id="capCatch"></p></div>
+   <div class="btns"><a class="btn red" id="capPlay" href="https://holofan5.github.io/Filmmaking-Life-Slots/" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn line" id="capMore" type="button">作品の詳細</button></div>
+  </div>
+  <div class="thumbs" id="thumbs" role="tablist" aria-label="作品を選ぶ"></div>
+ </div>
+</section>
+
+<div class="tick"><div class="wrap"><a href="#news" id="tick"><b>NEWS</b><time>2026.12.08</time><span>holofan5 Games 公式サイトをオープンしました</span></a></div></div>
+
+<section class="band" id="news" aria-labelledby="newsH">
+ <div class="wrap">
+  <div class="sh"><h2 id="newsH">NEWS</h2><p>ニュース</p>
+   <div class="filters r" id="newsF"><button class="chip" aria-pressed="true" data-k="all">すべて</button><button class="chip" aria-pressed="false" data-k="new">新作</button><button class="chip" aria-pressed="false" data-k="up">アップデート</button><button class="chip" aria-pressed="false" data-k="info">お知らせ</button></div>
+  </div>
+  <ul class="news" id="newsList"></ul>
+  <div class="more"><button class="btn ink" id="newsMore" type="button">もっと見る</button></div>
+ </div>
+</section>
+
+<section class="band games-band" id="games" aria-labelledby="gamesH">
+ <div class="wrap">
+  <div class="sh"><h2 id="gamesH">GAMES</h2><p>ゲーム一覧・全5作品</p>
+   <div class="filters r" id="gameF"><button class="chip" aria-pressed="true" data-k="all">すべて</button><button class="chip" aria-pressed="false" data-k="slot">人生スロット</button><button class="chip" aria-pressed="false" data-k="gacha">コレクションガチャ</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="band" id="series" aria-labelledby="seriesH">
+ <div class="wrap">
+  <div class="sh"><h2 id="seriesH">SERIES</h2><p>2つのシリーズ</p></div>
+  <div class="series">
+   <div class="ser">
+    <h3><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b0b12"/><rect x="7" y="9" width="7" height="22" rx="2" fill="#fff"/><rect x="16.5" y="9" width="7" height="22" rx="2" fill="#fff"/><rect x="26" y="9" width="7" height="22" rx="2" fill="#fff"/><path d="M5 20h30" stroke="#e8173c" stroke-width="2.4"/></svg>人生スロット</h3>
+    <p>スロットを1回まわすと、人生が1年進みます。能力や出来事、所属、順位が少しずつ決まり、最後に自分だけの結果カードが残るシミュレーションです。</p>
+    <table class="stack"><thead><tr><th>タイトル</th><th>期間</th><th>ライバル</th><th>目指すもの</th></tr></thead><tbody id="slotT"></tbody></table>
+   </div>
+   <div class="ser">
+    <h3><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b0b12"/><rect x="9" y="10" width="15" height="21" rx="2.5" fill="#e8173c" transform="rotate(-10 16 20)"/><rect x="16" y="9" width="15" height="21" rx="2.5" fill="#fff" transform="rotate(8 24 20)"/><path d="m23.6 14.5 1.2 2.6 2.8.3-2.1 1.9.6 2.8-2.5-1.4-2.5 1.4.6-2.8-2.1-1.9 2.8-.3z" fill="#e8173c"/></svg>コレクションガチャ</h3>
+    <p>無料で何度でも引けるカード収集ゲームです。図鑑のコンプリートと、実績の解除を目指します。課金やガチャ石はありません。</p>
+    <table class="stack"><thead><tr><th>タイトル</th><th>収録</th><th>実績</th><th>ガチャ</th></tr></thead><tbody id="gachaT"></tbody></table>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band about" id="about" aria-labelledby="aboutH">
+ <div class="wrap">
+  <div>
+   <div class="sh"><h2 id="aboutH">ABOUT</h2><p>holofan5 Games について</p></div>
+   <h3>URLを開けば、すぐに遊べる。</h3>
+   <p class="lead">holofan5 Games は、holofan5 が制作するブラウザゲームのレーベルです。アプリのインストールも会員登録もいらず、スマホでもパソコンでも、開いたその場で遊べるゲームを作っています。2026年12月に『声優ガチャ』を公開し、現在は人生スロットとコレクションガチャの2シリーズ・5作品を公開しています。</p>
+   <ul class="pill">
+    <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="8" y="3" width="14" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M13 23h4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>インストール不要</li>
+    <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M10 10l10 10" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><text x="15" y="19.5" text-anchor="middle" font-size="12" font-weight="900" fill="#fff" font-family="sans-serif">¥</text></svg>登録・課金なし</li>
+    <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M8 24h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><rect x="19" y="11" width="9" height="15" rx="2" fill="#e8173c" stroke="#fff" stroke-width="2.2"/></svg>スマホ・PC対応</li>
+   </ul>
+  </div>
+  <svg class="machine" viewBox="0 0 560 470" role="img" aria-label="holofan5 GAMES のロゴを掲げたスロットマシンのイラスト。3つのリールの中央に5が揃っている">
+   <defs>
+    <linearGradient id="reel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9b6c4"/><stop offset=".22" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#b9b6c4"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262634"/><stop offset="1" stop-color="#0b0b12"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5ca8"/><stop offset="1" stop-color="#6e4cff"/></linearGradient>
+    <clipPath id="win"><rect x="0" y="0" width="112" height="176" rx="10"/></clipPath>
+    <symbol id="s5" viewBox="0 0 80 80"><text x="40" y="66" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="70" fill="#e8173c">5</text></symbol>
+    <symbol id="sMic" viewBox="0 0 80 80"><rect x="28" y="8" width="24" height="38" rx="12" fill="#6e4cff"/><path d="M18 36a22 22 0 0 0 44 0" fill="none" stroke="#0b0b12" stroke-width="5" stroke-linecap="round"/><path d="M40 58v12M28 72h24" stroke="#0b0b12" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="sTile" viewBox="0 0 80 80"><rect x="16" y="6" width="48" height="66" rx="8" fill="#0f7a4c"/><rect x="16" y="4" width="48" height="62" rx="8" fill="#fffdf4" stroke="#d8cfae" stroke-width="2"/><text x="40" y="50" text-anchor="middle" font-family="serif" font-weight="900" font-size="38" fill="#c8281e">中</text></symbol>
+    <symbol id="sFilm" viewBox="0 0 80 80"><rect x="10" y="32" width="60" height="38" rx="4" fill="#0b0b12"/><path d="m10 22 56-12 3 12-56 12z" fill="#0b0b12"/><path d="m20 19.8 6 11M34 16.8l6 11M48 13.8l6 11" stroke="#fff" stroke-width="5"/><path d="M10 42h60" stroke="#fff" stroke-width="3" opacity=".5"/></symbol>
+    <symbol id="sCard" viewBox="0 0 80 80"><rect x="18" y="6" width="44" height="66" rx="7" fill="url(#card)"/><rect x="24" y="12" width="32" height="54" rx="4" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><text x="40" y="46" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="15" fill="#fff">SSR</text></symbol>
+    <symbol id="sStar" viewBox="0 0 80 80"><path d="m40 6 10 22 24 2-18 16 6 24-22-13-22 13 6-24L6 30l24-2z" fill="#f5b400" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/></symbol>
+   </defs>
+   <ellipse cx="270" cy="452" rx="230" ry="14" fill="#000" opacity=".25"/>
+   <rect x="58" y="4" width="424" height="86" rx="24" fill="#0b0b12"/>
+   <rect x="68" y="14" width="404" height="66" rx="16" fill="none" stroke="#ffd36b" stroke-width="6" stroke-dasharray="0 17" stroke-linecap="round"/>
+   <use href="#mark" x="96" y="23" width="44" height="44"/>
+   <text x="300" y="58" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="30" fill="#fff">holofan5 GAMES</text>
+   <rect x="30" y="84" width="480" height="356" rx="30" fill="url(#body)"/>
+   <rect x="30" y="84" width="480" height="356" rx="30" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+   <rect x="58" y="112" width="424" height="216" rx="18" fill="#05050a"/>
+   <g transform="translate(76 132)"><g clip-path="url(#win)"><rect width="112" height="176" fill="url(#reel)"/><use href="#sTile" x="26" y="-34" width="60" height="60"/><use href="#s5" x="18" y="48" width="76" height="76"/><use href="#sStar" x="28" y="138" width="56" height="56"/></g></g>
+   <g transform="translate(214 132)"><g clip-path="url(#win)"><rect width="112" height="176" fill="url(#reel)"/><use href="#sMic" x="26" y="-30" width="60" height="60"/><use href="#s5" x="18" y="48" width="76" height="76"/><use href="#sCard" x="28" y="140" width="56" height="56"/></g></g>
+   <g transform="translate(352 132)"><g clip-path="url(#win)"><rect width="112" height="176" fill="url(#reel)"/><use href="#sFilm" x="26" y="-32" width="60" height="60"/><use href="#s5" x="18" y="48" width="76" height="76"/><use href="#sTile" x="28" y="140" width="56" height="56"/></g></g>
+   <path d="M62 220h416" stroke="#e8173c" stroke-width="4" opacity=".9"/>
+   <circle cx="62" cy="220" r="8" fill="#e8173c"/><circle cx="478" cy="220" r="8" fill="#e8173c"/>
+   <rect x="58" y="346" width="424" height="70" rx="14" fill="#1b1b26"/>
+   <rect x="78" y="364" width="120" height="34" rx="8" fill="#05050a"/>
+   <text x="138" y="388" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="20" fill="#ffd36b">5 GAMES</text>
+   <circle cx="268" cy="381" r="18" fill="#2b2b38"/><circle cx="268" cy="378" r="15" fill="#fff"/>
+   <circle cx="322" cy="381" r="18" fill="#2b2b38"/><circle cx="322" cy="378" r="15" fill="#fff"/>
+   <circle cx="376" cy="381" r="18" fill="#2b2b38"/><circle cx="376" cy="378" r="15" fill="#fff"/>
+   <rect x="412" y="362" width="52" height="38" rx="19" fill="#8e0b22"/><rect x="412" y="358" width="52" height="38" rx="19" fill="#e8173c"/>
+   <rect x="510" y="250" width="22" height="64" rx="8" fill="#1b1b26"/>
+   <path d="M521 256V150" stroke="#c9c9d6" stroke-width="8" stroke-linecap="round"/>
+   <circle cx="521" cy="138" r="20" fill="#e8173c"/><circle cx="514" cy="131" r="6" fill="#fff" opacity=".55"/>
+  </svg>
+ </div>
+</section>
+
+<section class="band faq-band" id="faq" aria-labelledby="faqH">
+ <div class="wrap">
+  <div class="sh"><h2 id="faqH">FAQ</h2><p>よくある質問</p></div>
+  <div class="faq-grid">
+   <div class="faq">
+    <details><summary>料金はかかりますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>すべての作品を無料で遊べます。課金要素はありません。ガチャも何度でも無料で引けます。</p></div></details>
+    <details><summary>会員登録やアプリのインストールは必要ですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>どちらも不要です。各ゲームのページを開くと、すぐに遊べます。ブラウザの「ホーム画面に追加」を使うと、アプリのようにホーム画面から起動できます。</p></div></details>
+    <details><summary>セーブデータはどこに保存されますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>お使いのブラウザの中（LocalStorage）に保存されます。別の端末や別のブラウザには引き継がれません。ブラウザの閲覧データやサイトデータを削除すると、記録も消えますのでご注意ください。</p></div></details>
+    <details><summary>登場する人物や作品は実在のものですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>人生スロットシリーズに登場する作品・事務所・大会・映画賞などの名前は、すべて架空のものです。『声優ガチャ』は実在の声優を、『雀役ガチャ 雀牌録』は実在の麻雀の役を題材にした非公式のファンゲームです。</p></div></details>
+    <details><summary>結果をSNSでシェアできますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>全作品に X（旧Twitter）へのシェア機能があります。人生スロットシリーズでは、結果カードを画像として保存することもできます。</p></div></details>
+    <details><summary>不具合を見つけたときは？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>まずページの再読み込みをお試しください。改善しない場合は、<a href="#contact">お問い合わせ</a>の案内に沿って、端末・ブラウザ名と症状をお知らせください。</p></div></details>
+   </div>
+   <aside class="env" aria-labelledby="envH">
+    <h3 id="envH">推奨環境</h3>
+    <table class="stack">
+     <thead><tr><th>端末</th><th>ブラウザ</th></tr></thead>
+     <tbody>
+      <tr><td data-l="端末">iPhone・iPad</td><td data-l="ブラウザ">Safari</td></tr>
+      <tr><td data-l="端末">Android</td><td data-l="ブラウザ">Google Chrome</td></tr>
+      <tr><td data-l="端末">Windows・Mac</td><td data-l="ブラウザ">Chrome／Edge／Safari／Firefox</td></tr>
+     </tbody>
+    </table>
+    <p>各ブラウザの最新版でのご利用をおすすめします。JavaScript を有効にしてください。プライベートブラウズでは、記録が保存されない場合があります。</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="contactH">
+ <div class="wrap">
+  <div>
+   <div class="sh"><h2 id="contactH">CONTACT</h2><p>お問い合わせ</p></div>
+   <p>ゲームの不具合のご報告やご意見は、各ゲームの GitHub リポジトリの「Issues」からお寄せください（GitHub のアカウントが必要です）。いただいた内容は、今後のアップデートの参考にさせていただきます。</p>
+   <a class="btn ink" href="https://github.com/holofan5" target="_blank" rel="noopener">GitHub：holofan5<svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a>
+  </div>
+  <ul class="issues" id="issues"></ul>
+ </div>
+</section>
+</main>
+
+<footer class="ft">
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>holofan5</b><small>GAMES</small></span></a>
+    <p style="margin:0;max-width:26em">スマホとパソコンのブラウザで、無料ですぐに遊べるゲームを制作しています。</p>
+   </div>
+   <div><h4>ゲーム</h4><ul id="ftGames"></ul></div>
+   <div><h4>サイト</h4><ul><li><a href="#news">ニュース</a></li><li><a href="#games">ゲーム一覧</a></li><li><a href="#series">シリーズ</a></li><li><a href="#about">スタジオ</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#contact">お問い合わせ</a></li></ul></div>
+   <div><h4>ポリシー</h4><ul><li><button class="lk" type="button" data-doc="privacy">プライバシーポリシー</button></li><li><button class="lk" type="button" data-doc="terms">利用規約</button></li><li><a href="https://github.com/holofan5" target="_blank" rel="noopener">GitHub<svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 holofan5 Games</span><span>各ゲーム内の素材の権利表記は、それぞれのゲームのクレジットをご覧ください。</span></div>
+ </div>
+</footer>
+
+<button class="top" id="toTop" type="button" aria-label="ページの先頭へ"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 12 5-5 5 5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+<dialog id="dlg" aria-labelledby="dT" tabindex="-1"></dialog>
+
+<template id="t-privacy">
+ <h2 id="dT">プライバシーポリシー<small>制定日：2026年12月8日</small></h2>
+ <h3>1. 収集する情報</h3><p>holofan5 Games 公式サイト（以下「本サイト」）は、氏名・メールアドレスなどの個人情報を収集しません。お問い合わせフォームやアカウント登録もありません。</p>
+ <h3>2. Cookie・アクセス解析・広告</h3><p>本サイトは、Cookie、アクセス解析ツール、広告を使用していません。</p>
+ <h3>3. 外部サービス</h3><ul><li>文字の表示に Google Fonts（Google LLC）を利用しています。その際、Google が IP アドレスなどのアクセス情報を取得する場合があります。</li><li>本サイトを公開しているホスティングサービスが、アクセスログを取得する場合があります。</li><li>本サイトから GitHub など外部のサイトへ移動した場合は、移動先のプライバシーポリシーが適用されます。</li></ul>
+ <h3>4. 各ゲームについて</h3><p>各ゲームの進行データは、お使いのブラウザの中にのみ保存され、制作者を含む外部には送信されません。各ゲームでの情報の取り扱いは、それぞれのゲーム内の表記をご覧ください。</p>
+ <h3>5. 改定</h3><p>本ポリシーは必要に応じて改定することがあります。改定後の内容は、本サイトに掲載した時点で有効になります。</p>
+</template>
+<template id="t-terms">
+ <h2 id="dT">利用規約<small>制定日：2026年12月8日</small></h2>
+ <h3>第1条（料金）</h3><p>本サイトおよび各ゲームは無料で提供しています。ゲーム内のカード・ポイント・記録は、現金や有料アイテムと交換できず、財産的価値はありません。</p>
+ <h3>第2条（禁止事項）</h3><ul><li>法令または公序良俗に反する行為</li><li>ゲームの結果を、金銭や物品を賭ける行為に利用すること</li><li>本サイトや各ゲームを、自作と偽って配布する行為</li><li>本サイトや各ゲームの運営・表示を妨げる行為</li></ul>
+ <h3>第3条（免責）</h3><p>掲載内容の正確性や、すべての環境での動作を保証するものではありません。ブラウザのデータ削除などによるセーブデータの消失について、制作者は責任を負いません。</p>
+ <h3>第4条（権利）</h3><p>本サイトおよび各ゲームの著作権は holofan5 Games に帰属します。ゲーム内で使用している第三者の素材の権利は、それぞれの権利者に帰属します。</p>
+ <h3>第5条（ファンゲームについて）</h3><p>『声優ガチャ』『雀役ガチャ 雀牌録』は、ファンが制作した非公式のゲームです。特定の企業・団体・作品とは関係ありません。</p>
+ <h3>第6条（変更・終了）</h3><p>本サイトおよび各ゲームの内容は、予告なく変更・終了することがあります。</p>
+</template>
+
+<script>
+{
+const G=[
+{id:'film',t:'映画制作人生スロット',en:'Filmmaking Life Slots',s:'slot',url:'https://holofan5.github.io/Filmmaking-Life-Slots/',repo:'Filmmaking-Life-Slots',d:'2026.12.08',c:'#6a43d6',catch:'確率0.0005%。君は世界の頂点で撮れるか。',desc:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。助監督修行やインディーズ映画祭を経て監督デビューし、同い年の映画監督志望50,000人の頂点を目指します。',st:[['50,000人','同い年のライバル'],['20','撮れるジャンル'],['97賞','架空の映画賞']],f:['アニメーションやドキュメンタリーなど、20ジャンルから作品を撮る','助監督修行やインディーズ映画祭を経て、監督デビュー','国内・世界の興行分析と、第10弾以上も続く入場者特典','スタジオ設立と、架空の映画賞97賞','台の設定1〜6と、実績トロフィー63種','結果画像の保存と X へのシェア'],note:'登場する映画祭・映画賞・企業・作品はすべて架空です。',span:'18歳〜最長80歳',rv:'50,000人',goal:'世界の頂点（確率0.0005%）'},
+{id:'manzai',t:'漫才人生スロット',en:'Manzai Life Slot',s:'slot',url:'https://holofan5.github.io/Manzai-Life-Slot/',repo:'Manzai-Life-Slot',d:'2026.12.07',c:'#2a4fc4',catch:'生涯現役の確率 約0.1%。君は売れっ子芸人になれるか。',desc:'1回転＝1年。小学1年から芸歴50年まで、漫才師の人生をスロットで回します。ピン・コンビ・トリオから形を選び、同期10,000人の中で何位になれるかに挑みます。',st:[['10,000人','同期のライバル'],['253会場','47都道府県の架空の会場'],['70本','架空のテレビ番組']],f:['芸人の形態はピン・コンビ・トリオから選べる','担当はボケかツッコミ、芸風は漫才・コント・両刀','架空の大会24種と、架空の事務所20社','台の設定1〜6（設定6は1回プレイすると解放）','名前は空欄にすると自動で生成','結果画像の保存と X へのシェア'],note:'大会・番組・会場・事務所の名前はすべて架空です。',span:'小1〜芸歴50年',rv:'10,000人',goal:'生涯現役（約0.1%）'},
+{id:'seiyu-life',t:'声優人生スロット',en:'Voice Actor Life Slot',s:'slot',url:'https://holofan5.github.io/Seiyu-Life-Slot-Game/',repo:'Seiyu-Life-Slot-Game',d:'2026.12.07',c:'#4b39c8',catch:'生涯現役の確率 約0.5%。君は声優になれるか。',desc:'小学1年から80歳まで、1回転＝1年。スロットで育てる声優人生シミュレーションです。同い年のライバル100,000人の中で、主演やヒット作をつかみ、生涯現役を目指します。',st:[['100,000人','同い年のライバル'],['約60万','架空の作品タイトル'],['71社','架空の声優事務所']],f:['演技力・歌唱力・トーク力・ルックス・メンタル・運の6つの能力','得意な能力を1つ選ぶと、その成長が1.35倍に','主演・ヒット・覚醒・RUSH で人生が大きく動く','台の設定1〜6は毎回ランダム。結果画面で判明','集められる称号は23種','結果画像の保存と X へのシェア'],note:'作品名・事務所名はすべて架空です。',span:'小1〜80歳',rv:'100,000人',goal:'生涯現役（約0.5%）'},
+{id:'jyanyaku',t:'雀役ガチャ 雀牌録',en:'Jyanyaku Gacha',s:'gacha',url:'https://holofan5.github.io/Jyanyaku-gacha/',repo:'Jyanyaku-gacha',d:'2026.12.05',c:'#0f8a55',catch:'麻雀の役 1,215種を、卓からツモって集めよう。',desc:'深緑の麻雀卓から「役札」をツモる、無料のカード収集ゲームです。通常役・ローカル役から、中国麻雀・台湾麻雀など各地の役まで、読み・解説・牌姿つきで収録しています。',st:[['1,215種','収録している役札'],['15段階','マイナス役を含むレア度'],['126種','実績']],f:['「1回引く」「10連引く」どちらも無料で何度でも','レア度は C から XR まで。チョンボや包を札にした「マイナス役」も','札ごとに読み・短い解説・サンプル牌姿','1枚ツモるごとに1pt。ポイント交換所で確定ツモ','隠し実績を含む126種の実績','ツモ結果や図鑑の達成率を X でシェア'],note:'非公式のファンゲームです。翻数や成立条件は、ルールや地域によって異なる場合があります。',inc:'役札 1,215種',ach:'126種',ga:'1回・10連（無料）'},
+{id:'seiyu-gacha',t:'声優ガチャ',en:'Seiyu Gacha',s:'gacha',url:'https://holofan5.github.io/Seiyu-Gacha-/',repo:'Seiyu-Gacha-',d:'2026.12.01',v:'V1.55',c:'#d01f80',catch:'実在の声優 3,149人をカードで集めよう。',desc:'実在の声優3,149人をカードで集める、無料のブラウザゲームです。声優モード・アニメ制作会社モード・PRIMEモードの3つのガチャで、図鑑とユニットの完成を目指します。',st:[['3,149人','収録している声優'],['740枚','PRIMEカード'],['489個','称号・実績']],f:['単発ガチャと10連ガチャ（10連は10枚目がSR以上確定）','人気声優が最も輝いた年を1枚にした「PRIMEカード」','アニメ制作会社545社のカードを集める制作会社モード','ユニット297組。メンバーを揃えるとユニットが完成','UR以上の天井と、ptで引けるポイント交換所','ゲーム内の「お知らせ」でアップデート情報を配信'],note:'非公式のファンゲームです。',inc:'声優 3,149人',ach:'489個',ga:'単発・10連（10枚目SR以上確定）'}
+];
+const N=[
+{d:'2026.12.08',k:'info',t:'holofan5 Games 公式サイトをオープンしました',b:'『声優ガチャ』『雀役ガチャ 雀牌録』『声優人生スロット』『漫才人生スロット』『映画制作人生スロット』の5作品をまとめた公式サイトです。新作やアップデートの情報は、このページでお知らせします。'},
+{d:'2026.12.08',k:'new',g:'film',t:'『映画制作人生スロット』を公開しました',b:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。20ジャンルから作品を撮り、同い年の映画監督志望50,000人の頂点を目指してください。'},
+{d:'2026.12.07',k:'new',g:'manzai',t:'『漫才人生スロット』を公開しました',b:'小学1年から芸歴50年まで、漫才師の人生をスロットで回すゲームです。ピン・コンビ・トリオから形を選び、同期10,000人の中での順位を競います。'},
+{d:'2026.12.07',k:'up',g:'seiyu-gacha',t:'『声優ガチャ』V1.55 アップデートを公開しました',b:'PRIMEカードを99枚追加しました（641枚 → 740枚）。今回から、通常カードが R・UC の声優にも PRIMEカードがあります。'},
+{d:'2026.12.07',k:'new',g:'seiyu-life',t:'『声優人生スロット』を公開しました',b:'小学1年から80歳まで、1回転＝1年で声優の人生を育てるスロットゲームです。生涯現役の確率は約0.5%。同い年のライバル100,000人に挑んでください。'},
+{d:'2026.12.06',k:'up',g:'seiyu-gacha',t:'『声優ガチャ』V1.5 アップデート：PRIMEカードが登場',b:'人気声優が最も輝いた年を1枚にした新しいカード「PRIMEカード」を追加しました。カードには、その年の出来事の解説と代表作が載っています。'},
+{d:'2026.12.05',k:'new',g:'jyanyaku',t:'『雀役ガチャ 雀牌録』を公開しました',b:'麻雀の役を札にして集める、無料のカード収集ゲームです。通常役・ローカル役から各地の麻雀の役まで、1,215種の役札を収録しています。'},
+{d:'2026.12.05',k:'up',g:'seiyu-gacha',t:'『声優ガチャ』V1.45 アップデート：アニメ制作会社モードを追加',b:'パック画面に「アニメ制作会社モード」を追加しました。声優のかわりに、アニメーション制作会社のカードだけが出るガチャを引けます。'},
+{d:'2026.12.04',k:'up',g:'seiyu-gacha',t:'『声優ガチャ』V1.4 アップデートを公開しました',b:'一部の声優のカード詳細に「プロフィール」と、カードよりくわしい代表作の一覧を追加しました（200人）。'},
+{d:'2026.12.03',k:'up',g:'seiyu-gacha',t:'『声優ガチャ』V1.3 アップデート：ユニット図鑑を追加',b:'図鑑に「ユニット」を追加しました。メンバー全員のカードを集めると、ユニットの画像が現れます。'},
+{d:'2026.12.01',k:'new',g:'seiyu-gacha',t:'『声優ガチャ』を公開しました',b:'実在の声優をカードで集める、無料のブラウザゲームです。単発ガチャと10連ガチャ（10枚目はSR以上確定）で、図鑑のコンプリートを目指してください。'}
+];
+const KN={new:'新作',up:'アップデート',info:'お知らせ'};
+const SN={slot:'人生スロット',gacha:'コレクションガチャ'};
+const NEWEST=G[0].id;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ext='<svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg>';
+const chev='<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg>';
+const byId=id=>G.find(g=>g.id===id);
+const stat=s=>{const m=/^(約)?([\d,]+)(.*)$/.exec(s[0]);const v=m?`${m[1]?'<small>約</small>':''}${m[2]}${m[3]?`<small>${esc(m[3])}</small>`:''}`:esc(s[0]);return `<div><b>${v}</b><span>${esc(s[1])}</span></div>`};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* carousel */
+const kv=$('kv'),thumbs=$('thumbs'),hero=document.querySelector('.hero');
+kv.innerHTML=G.map((g,i)=>`<a class="slide${i?'':' on'}" href="${g.url}" target="_blank" rel="noopener" data-i="${i}" aria-label="${esc(g.t)}を遊ぶ（新しいタブで開きます）"><img src="img/kv-${g.id}.jpg" alt="${esc(g.t)} キービジュアル" width="1200" height="630"${i>1?' loading="lazy"':''}>${g.id===NEWEST?'<span class="new">NEW</span>':''}</a>`).join('');
+thumbs.innerHTML=G.map((g,i)=>`<button class="th" role="tab" aria-selected="${i?'false':'true'}" data-i="${i}" aria-label="${esc(g.t)}"><img src="img/kv-${g.id}.jpg" alt="" loading="lazy"><span>${esc(g.t)}</span><em class="bar"><i></i></em></button>`).join('');
+const slides=[...kv.children],ths=[...thumbs.children];
+let cur=-1,el=0,last=0,hold=0,lockU=0,hovered=false,visible=true;
+const DUR=6500;
+function fillCap(i){
+ const g=G[i];
+ $('capTags').innerHTML=(g.id===NEWEST?'<span class="tag red">NEW</span>':'')+`<span class="tag dim">${SN[g.s]}</span><span class="tag dim">${g.d} 公開</span><span class="tag dim">無料・スマホ／PC</span>`;
+ $('capTitle').textContent=g.t;
+ $('capCatch').textContent=g.catch;
+ $('capPlay').href=g.url;
+}
+function setActive(i){
+ if(i===cur)return;cur=i;el=0;
+ slides.forEach((s,k)=>s.classList.toggle('on',k===i));
+ ths.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.querySelector('i').style.transform='scaleX(0)'});
+ hero.style.setProperty('--gc',G[i].c);
+ fillCap(i);
+}
+/* reserve the tallest caption so the page below never jumps when slides change */
+function capFit(){const box=$('capTxt');box.style.minHeight='';let m=0;G.forEach((g,i)=>{fillCap(i);m=Math.max(m,box.offsetHeight)});fillCap(cur<0?0:cur);box.style.minHeight=m+'px'}
+function goTo(i,smooth=true){
+ i=(i+G.length)%G.length;const s=slides[i];
+ lockU=performance.now()+(smooth&&!reduce?1500:0);
+ kv.scrollTo({left:s.offsetLeft+s.offsetWidth/2-kv.clientWidth/2,behavior:smooth&&!reduce?'smooth':'auto'});
+ setActive(i);
+}
+let raf=0;
+function sync(){const mid=kv.scrollLeft+kv.clientWidth/2;let b=0,bd=1e9;slides.forEach((s,k)=>{const d=Math.abs(s.offsetLeft+s.offsetWidth/2-mid);if(d<bd){bd=d;b=k}});setActive(b)}
+kv.addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;if(performance.now()>=lockU)sync()})},{passive:true});
+kv.addEventListener('scrollend',()=>{lockU=0;sync()});
+kv.addEventListener('click',e=>{const s=e.target.closest('.slide');if(s&&+s.dataset.i!==cur){e.preventDefault();goTo(+s.dataset.i)}});
+kv.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goTo(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();goTo(cur-1)}});
+$('prev').onclick=()=>goTo(cur-1);$('next').onclick=()=>goTo(cur+1);
+thumbs.addEventListener('click',e=>{const t=e.target.closest('.th');if(t)goTo(+t.dataset.i)});
+const pause=()=>{hold=performance.now()+9000;lockU=0};
+['pointerdown','wheel','touchstart'].forEach(ev=>kv.addEventListener(ev,pause,{passive:true}));
+hero.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hovered=true});
+hero.addEventListener('pointerleave',()=>{hovered=false});
+const io=new IntersectionObserver(es=>{visible=es[0].isIntersecting},{threshold:.3});io.observe(hero);
+function tick(now){
+ const dt=last?Math.min(now-last,100):0;last=now;
+ let fv=false;try{fv=!!hero.querySelector(':focus-visible')}catch(e){}
+ const paused=hovered||!visible||document.hidden||now<hold||fv||$('dlg').open;
+ if(!paused){el+=dt;if(el>=DUR){goTo(cur+1)}}
+ const b=ths[cur]&&ths[cur].querySelector('i');if(b)b.style.transform=`scaleX(${Math.min(el/DUR,1)})`;
+ requestAnimationFrame(tick);
+}
+setActive(0);capFit();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(capFit);
+requestAnimationFrame(()=>goTo(0,false));
+if(!reduce)requestAnimationFrame(tick);
+let rz=0;addEventListener('resize',()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(()=>{const s=slides[cur];lockU=performance.now()+300;kv.scrollLeft=s.offsetLeft+s.offsetWidth/2-kv.clientWidth/2;capFit()})});
+
+/* news */
+const nl=$('newsList');let nk='all',nAll=false;
+nl.innerHTML=N.map(n=>`<li data-k="${n.k}"><details><summary><time datetime="${n.d.replace(/\./g,'-')}">${n.d}</time><span class="cat k-${n.k}">${KN[n.k]}</span><span class="tt">${esc(n.t)}</span>${chev}</summary><div class="nb"><p>${esc(n.b)}</p>${n.g?`<a href="${byId(n.g).url}" target="_blank" rel="noopener">${esc(byId(n.g).t)}を遊ぶ${ext}</a>`:'<a href="#games">ゲーム一覧を見る</a>'}</div></details></li>`).join('');
+function drawNews(){let c=0;[...nl.children].forEach(li=>{const m=nk==='all'||li.dataset.k===nk;li.hidden=!m||(!nAll&&c>=6);if(m)c++});const total=N.filter(n=>nk==='all'||n.k===nk).length;$('newsMore').parentElement.hidden=nAll||total<=6}
+$('newsF').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;nk=b.dataset.k;[...$('newsF').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawNews()};
+$('newsMore').onclick=()=>{nAll=true;drawNews()};
+drawNews();
+const n0=N[0];$('tick').innerHTML=`<b>NEWS</b><time>${n0.d}</time><span>${esc(n0.t)}</span>`;
+
+/* games */
+const grid=$('grid');
+grid.innerHTML=G.map((g,i)=>`<article class="game${i?'':' feat'}" data-s="${g.s}" aria-labelledby="g-${g.id}">
+<a class="gimg" href="${g.url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${i?'':`<img class="bk" src="img/kv-${g.id}.jpg" alt="" loading="lazy">`}<img class="main" src="img/kv-${g.id}.jpg" alt="" width="1200" height="630" loading="lazy">${g.id===NEWEST?'<span class="new">NEW</span>':''}</a>
+<div class="gb"><p class="tags"><span class="tag">${SN[g.s]}</span>${g.v?`<span class="tag">${g.v}</span>`:''}</p>
+<h3 id="g-${g.id}">${esc(g.t)}<small>${esc(g.en)}</small></h3>
+<p>${esc(i?g.catch:g.desc)}</p>
+${i?'':`<div class="stats">${g.st.map(stat).join('')}</div>`}
+<dl class="meta"><div><dt>公開日</dt><dd>${g.d}</dd></div><div><dt>料金</dt><dd>無料</dd></div><div><dt>対応</dt><dd>スマホ・PC（ブラウザ）</dd></div></dl>
+<div class="btns"><a class="btn red" href="${g.url}" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>遊ぶ</a><button class="btn ink" type="button" data-detail="${g.id}">詳細を見る</button></div></div></article>`).join('');
+$('gameF').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;[...$('gameF').children].forEach(x=>x.setAttribute('aria-pressed',x===b));[...grid.children].forEach(a=>{a.hidden=!(k==='all'||a.dataset.s===k)})};
+
+/* series tables */
+$('slotT').innerHTML=G.filter(g=>g.s==='slot').map(g=>`<tr><td data-l="タイトル"><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></td><td data-l="期間" class="n">${g.span}</td><td data-l="ライバル" class="n">${g.rv}</td><td data-l="目指すもの">${g.goal}</td></tr>`).join('');
+$('gachaT').innerHTML=G.filter(g=>g.s==='gacha').map(g=>`<tr><td data-l="タイトル"><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></td><td data-l="収録" class="n">${g.inc}</td><td data-l="実績" class="n">${g.ach}</td><td data-l="ガチャ">${g.ga}</td></tr>`).join('');
+
+/* contact + footer */
+$('issues').innerHTML=G.map(g=>`<li><a href="https://github.com/holofan5/${g.repo}/issues" target="_blank" rel="noopener">${esc(g.t)}<span>Issues${ext}</span></a></li>`).join('');
+$('ftGames').innerHTML=G.map(g=>`<li><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></li>`).join('');
+
+/* dialogs */
+const dlg=$('dlg');
+const xBtn='<button class="x" type="button" aria-label="閉じる" data-close><svg viewBox="0 0 18 18"><path d="m3 3 12 12M15 3 3 15" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>';
+function setHash(h){try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch(e){}}
+function openGame(id){
+ const g=byId(id);if(!g)return;
+ dlg.className='';
+ dlg.innerHTML=`${xBtn}<div class="dk"><img src="img/kv-${g.id}.jpg" alt="${esc(g.t)} キービジュアル" width="1200" height="630"></div><div class="db">
+<p class="tags">${g.id===NEWEST?'<span class="tag red" style="color:#fff">NEW</span>':''}<span class="tag">${SN[g.s]}</span><span class="tag">${g.d} 公開</span>${g.v?`<span class="tag">${g.v}</span>`:''}<span class="tag">無料</span></p>
+<h2 id="dT">${esc(g.t)}<small>${esc(g.en)}</small></h2>
+<p class="c">${esc(g.catch)}</p><p style="margin:0">${esc(g.desc)}</p>
+<div class="dgrid"><div><div class="stats">${g.st.map(stat).join('')}</div>
+<ul class="feat-list" style="margin-top:20px">${g.f.map(x=>`<li><svg aria-hidden="true"><use href="#i-check"/></svg>${esc(x)}</li>`).join('')}</ul></div>
+<div class="shots" style="margin-top:0"><figure><img src="img/sp-${g.id}.jpg" alt="${esc(g.t)} スマートフォンでの画面" width="585" height="996" loading="lazy"><figcaption>スマートフォン</figcaption></figure><figure><img src="img/pc-${g.id}.jpg" alt="${esc(g.t)} パソコンでの画面" width="1200" height="750" loading="lazy"><figcaption>パソコン</figcaption></figure></div></div>
+<div class="dfoot"><a class="btn red" href="${g.url}" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn ink" type="button" data-close>閉じる</button><p class="note">${esc(g.note)}<br><code>${g.url}</code></p></div></div>`;
+ show();setHash('game-'+id);
+}
+function openDoc(k){const t=$('t-'+k);if(!t)return;dlg.className='doc';dlg.innerHTML=xBtn+'<div class="db" style="max-width:760px">'+t.innerHTML+'</div>';show();setHash(k)}
+function show(){if(!dlg.open){dlg.showModal()}dlg.focus({preventScroll:true});dlg.scrollTop=0;document.documentElement.classList.add('lock')}
+dlg.addEventListener('close',()=>{document.documentElement.classList.remove('lock');if(/^#(game-|privacy|terms)/.test(location.hash))setHash('')});
+dlg.addEventListener('click',e=>{if(e.target.closest('[data-close]')){dlg.close();return}if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});
+document.addEventListener('click',e=>{const d=e.target.closest('[data-detail]');if(d){openGame(d.dataset.detail);return}const p=e.target.closest('[data-doc]');if(p)openDoc(p.dataset.doc)});
+$('capMore').onclick=()=>openGame(G[cur].id);
+function route(){const h=location.hash.slice(1);if(h.startsWith('game-'))openGame(h.slice(5));else if(h==='privacy'||h==='terms')openDoc(h)}
+addEventListener('hashchange',route);route();
+
+/* header + top */
+const bg=$('burger'),nav=$('gnav');
+const menu=o=>{bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');nav.classList.toggle('open',o)};
+bg.onclick=()=>menu(bg.getAttribute('aria-expanded')!=='true');
+nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!e.target.closest('#gnav,#burger'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);bg.focus()}});
+const wide=matchMedia('(min-width:1081px)');(wide.addEventListener?wide.addEventListener('change',()=>menu(false)):wide.addListener(()=>menu(false)));
+const tt=$('toTop');
+addEventListener('scroll',()=>tt.classList.toggle('show',scrollY>700),{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+}
+</script>
+</body>
+</html>
