@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>holofan5 Games 公式サイト</title>
-<meta name="claude:search" content="holofan5 Games の公式サイト。声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロットの5作品を、キービジュアルのスライダー、ニュース、作品一覧と詳細、よくある質問でまとめたゲームレーベルのポータルページ。黒いステージに各作品のキービジュアルが並ぶ、ゲーム会社の公式サイト風のデザイン。">
-<meta name="description" content="holofan5 Games の公式サイト。声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロット。スマホとパソコンのブラウザで、無料・登録なしですぐに遊べるゲームを公開しています。">
+<meta name="claude:search" content="holofan5 Games の公式サイト。流行語ガチャ2026、声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロットの6作品を、キービジュアルのスライダー、ニュース、作品一覧と詳細、よくある質問でまとめたゲームレーベルのポータルページ。黒いステージに各作品のキービジュアルが並ぶ、ゲーム会社の公式サイト風のデザイン。">
+<meta name="description" content="holofan5 Games の公式サイト。流行語ガチャ2026、声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロット。スマホとパソコンのブラウザで、無料・登録なしですぐに遊べるゲームを公開しています。">
 <meta name="theme-color" content="#0b0b12">
 <!-- 公開URL：https://holofan5.github.io/holofan5-Games/ （公開先を変えたら canonical・og:url・og:image・twitter:image の4か所を書き換えてください）
      画像ファイルはすべて index.html と同じ場所に置きます（img フォルダは使いません） -->
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="holofan5 Games">
 <meta property="og:title" content="holofan5 Games 公式サイト">
-<meta property="og:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。声優ガチャ／雀役ガチャ／声優人生スロット／漫才人生スロット／映画制作人生スロット">
+<meta property="og:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。流行語ガチャ2026／声優ガチャ／雀役ガチャ／声優人生スロット／漫才人生スロット／映画制作人生スロット">
 <meta property="og:url" content="https://holofan5.github.io/holofan5-Games/">
 <meta property="og:image" content="https://holofan5.github.io/holofan5-Games/ogp.jpg">
 <meta property="og:image:width" content="1200">
@@ -108,7 +108,7 @@ h2,h3,.cap p.c,.db .c{word-break:auto-phrase}
 .btn.ink{border-color:var(--ink);color:var(--ink);background:none}
 @media(hover:hover){.btn.ink:hover{background:var(--ink);color:#fff}}
 .btn svg.play{width:14px;height:14px}
-.thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.2vw,14px);margin-top:22px}
+.thumbs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(6px,1.2vw,14px);margin-top:22px}
 .th{all:unset;cursor:pointer;display:block;border-radius:10px}
 .th:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .th img{aspect-ratio:1200/630;object-fit:cover;width:100%;border-radius:8px;opacity:.5;transition:opacity .3s;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
@@ -193,6 +193,7 @@ details[open] .chev{transform:rotate(180deg)}
 .stats b small{font-size:.62em;margin-inline:.06em}
 .stats span{display:block;font-size:13px;color:var(--mute);line-height:1.4;margin-top:4px}
 @media(max-width:1080px){.game.feat{grid-template-columns:minmax(0,1fr)}.game.feat .gimg{aspect-ratio:1200/630;display:block}.game.feat .gimg .bk{display:none}.game.feat .gimg .main{height:100%;box-shadow:none}}
+@media(min-width:701px){.game.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.game.wide .gimg{aspect-ratio:auto;min-height:100%;display:grid;place-items:center}.game.wide .gimg img{height:auto;aspect-ratio:1200/630}.game.wide .gb{justify-content:center}}
 @media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.gb{padding:18px 18px 20px}.gb .btn{flex:1}}
 
 /* series */
@@ -202,6 +203,7 @@ details[open] .chev{transform:rotate(180deg)}
 .ser>p{margin:0 0 18px;color:var(--mute)}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td{word-break:auto-phrase}
 thead th{font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink);white-space:nowrap}
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 td a{font-weight:700;text-decoration:none}
@@ -276,6 +278,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
 .db h2 small{display:block;font:700 14px/1.4 var(--txt);color:var(--mute);margin-top:8px}
 .db .tags{color:var(--mute)}
 .db .tag{color:var(--ink);border-color:var(--line);background:var(--bg2)}
+.db .tag.red{color:#fff;border-color:var(--red);background:var(--red)}
 .db .c{font:700 18px/1.6 var(--txt);margin:18px 0 8px}
 .dgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:24px}
 @media(max-width:860px){.dgrid{grid-template-columns:minmax(0,1fr)}.shots{max-width:560px}}
@@ -330,14 +333,14 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
  <button class="arrow next" id="next" aria-label="次の作品"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
  <div class="hw">
   <div class="cap">
-   <div id="capTxt"><p class="tags" id="capTags"></p><h2 id="capTitle">映画制作人生スロット</h2><p class="c" id="capCatch"></p></div>
-   <div class="btns"><a class="btn red" id="capPlay" href="https://holofan5.github.io/Filmmaking-Life-Slots/" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn line" id="capMore" type="button">作品の詳細</button></div>
+   <div id="capTxt"><p class="tags" id="capTags"></p><h2 id="capTitle">流行語ガチャ2026</h2><p class="c" id="capCatch"></p></div>
+   <div class="btns"><a class="btn red" id="capPlay" href="https://holofan5.github.io/Buzzword-Gacha-2026/" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn line" id="capMore" type="button">作品の詳細</button></div>
   </div>
   <div class="thumbs" id="thumbs" role="tablist" aria-label="作品を選ぶ"></div>
  </div>
 </section>
 
-<div class="tick"><div class="wrap"><a href="#news" id="tick"><b>NEWS</b><time>2026.12.09</time><span>holofan5 Games 公式サイトをオープンしました</span></a></div></div>
+<div class="tick"><div class="wrap"><a href="#news" id="tick"><b>NEWS</b><time>2026.12.09</time><span>『流行語ガチャ2026』を公開しました</span></a></div></div>
 
 <section class="band" id="news" aria-labelledby="newsH">
  <div class="wrap">
@@ -351,7 +354,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
 
 <section class="band games-band" id="games" aria-labelledby="gamesH">
  <div class="wrap">
-  <div class="sh"><h2 id="gamesH">GAMES</h2><p>ゲーム一覧・全5作品</p>
+  <div class="sh"><h2 id="gamesH">GAMES</h2><p>ゲーム一覧・全6作品</p>
    <div class="filters r" id="gameF"><button class="chip" aria-pressed="true" data-k="all">すべて</button><button class="chip" aria-pressed="false" data-k="slot">人生スロット</button><button class="chip" aria-pressed="false" data-k="gacha">コレクションガチャ</button></div>
   </div>
   <div class="grid" id="grid"></div>
@@ -381,7 +384,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
   <div>
    <div class="sh"><h2 id="aboutH">ABOUT</h2><p>holofan5 Games について</p></div>
    <h3>URLを開けば、すぐに遊べる。</h3>
-   <p class="lead">holofan5 Games は、holofan5 が制作するブラウザゲームのレーベルです。アプリのインストールも会員登録もいらず、スマホでもパソコンでも、開いたその場で遊べるゲームを作っています。2026年12月に『声優ガチャ』を公開し、現在は人生スロットとコレクションガチャの2シリーズ・5作品を公開しています。</p>
+   <p class="lead">holofan5 Games は、holofan5 が制作するブラウザゲームのレーベルです。アプリのインストールも会員登録もいらず、スマホでもパソコンでも、開いたその場で遊べるゲームを作っています。2026年12月に『声優ガチャ』を公開し、現在は人生スロットとコレクションガチャの2シリーズ・6作品を公開しています。</p>
    <ul class="pill">
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="8" y="3" width="14" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M13 23h4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>インストール不要</li>
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M10 10l10 10" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><text x="15" y="19.5" text-anchor="middle" font-size="12" font-weight="900" fill="#fff" font-family="sans-serif">¥</text></svg>登録・課金なし</li>
@@ -416,7 +419,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
    <circle cx="62" cy="220" r="8" fill="#e8173c"/><circle cx="478" cy="220" r="8" fill="#e8173c"/>
    <rect x="58" y="346" width="424" height="70" rx="14" fill="#1b1b26"/>
    <rect x="78" y="364" width="120" height="34" rx="8" fill="#05050a"/>
-   <text x="138" y="388" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="20" fill="#ffd36b">5 GAMES</text>
+   <text x="138" y="388" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="20" fill="#ffd36b">6 GAMES</text>
    <circle cx="268" cy="381" r="18" fill="#2b2b38"/><circle cx="268" cy="378" r="15" fill="#fff"/>
    <circle cx="322" cy="381" r="18" fill="#2b2b38"/><circle cx="322" cy="378" r="15" fill="#fff"/>
    <circle cx="376" cy="381" r="18" fill="#2b2b38"/><circle cx="376" cy="378" r="15" fill="#fff"/>
@@ -436,7 +439,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
     <details><summary>料金はかかりますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>すべての作品を無料で遊べます。課金要素はありません。ガチャも何度でも無料で引けます。</p></div></details>
     <details><summary>会員登録やアプリのインストールは必要ですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>どちらも不要です。各ゲームのページを開くと、すぐに遊べます。ブラウザの「ホーム画面に追加」を使うと、アプリのようにホーム画面から起動できます。</p></div></details>
     <details><summary>セーブデータはどこに保存されますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>お使いのブラウザの中（LocalStorage）に保存されます。別の端末や別のブラウザには引き継がれません。ブラウザの閲覧データやサイトデータを削除すると、記録も消えますのでご注意ください。</p></div></details>
-    <details><summary>登場する人物や作品は実在のものですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>人生スロットシリーズに登場する作品・事務所・大会・映画賞などの名前は、すべて架空のものです。『声優ガチャ』は実在の声優を、『雀役ガチャ 雀牌録』は実在の麻雀の役を題材にした非公式のファンゲームです。</p></div></details>
+    <details><summary>登場する人物や作品は実在のものですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>人生スロットシリーズに登場する作品・事務所・大会・映画賞などの名前は、すべて架空のものです。『声優ガチャ』は実在の声優を、『雀役ガチャ 雀牌録』は実在の麻雀の役を、『流行語ガチャ2026』は2026年に実際に話題になった言葉を題材にした非公式のファンゲームです。</p></div></details>
     <details><summary>結果をSNSでシェアできますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>全作品に X（旧Twitter）へのシェア機能があります。人生スロットシリーズでは、結果カードを画像として保存することもできます。</p></div></details>
     <details><summary>不具合を見つけたときは？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>まずページの再読み込みをお試しください。改善しない場合は、<a href="#contact">お問い合わせ</a>の案内に沿って、端末・ブラウザ名と症状をお知らせください。</p></div></details>
    </div>
@@ -501,13 +504,14 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
  <h3>第2条（禁止事項）</h3><ul><li>法令または公序良俗に反する行為</li><li>ゲームの結果を、金銭や物品を賭ける行為に利用すること</li><li>本サイトや各ゲームを、自作と偽って配布する行為</li><li>本サイトや各ゲームの運営・表示を妨げる行為</li></ul>
  <h3>第3条（免責）</h3><p>掲載内容の正確性や、すべての環境での動作を保証するものではありません。ブラウザのデータ削除などによるセーブデータの消失について、制作者は責任を負いません。</p>
  <h3>第4条（権利）</h3><p>本サイトおよび各ゲームの著作権は holofan5 Games に帰属します。ゲーム内で使用している第三者の素材の権利は、それぞれの権利者に帰属します。</p>
- <h3>第5条（ファンゲームについて）</h3><p>『声優ガチャ』『雀役ガチャ 雀牌録』は、ファンが制作した非公式のゲームです。特定の企業・団体・作品とは関係ありません。</p>
+ <h3>第5条（ファンゲームについて）</h3><p>『声優ガチャ』『雀役ガチャ 雀牌録』『流行語ガチャ2026』は、ファンが制作した非公式のゲームです。特定の企業・団体・作品とは関係ありません。</p>
  <h3>第6条（変更・終了）</h3><p>本サイトおよび各ゲームの内容は、予告なく変更・終了することがあります。</p>
 </template>
 
 <script>
 {
 const G=[
+{id:'buzzword',t:'流行語ガチャ2026',en:'Buzzword Gacha 2026',s:'gacha',url:'https://holofan5.github.io/Buzzword-Gacha-2026/',repo:'Buzzword-Gacha-2026',d:'2026.12.09',c:'#1a9cc9',catch:'2026年の流行語・ネットミーム 545種をカードで集めよう。',desc:'2026年にトレンド入りした流行語やネットミームが、カードになって出てくる無料のガチャです。社会・エンタメ・SNSミームなど12カテゴリの545種を収録し、カードごとに流行した背景や元ネタの解説が読めます。',st:[['545種','収録カード'],['12','カテゴリ'],['47個','実績']],f:['「1回引く」「10連引く」どちらも無料で何度でも','レアリティは C から LR までの7段階。LR の出現率は0.5%','SSR以上は激しい演出、LR には専用の超豪華演出','カードを押すと、流行した背景や元ネタの解説が読める','図鑑は名前検索と、レアリティ・カテゴリで絞り込み','カード画像を作って X にシェア'],note:'非公式のファンゲームです。カードの解説は2026年12月時点の報道・公開情報をもとにしています。',inc:'カード 545種',ach:'47個',ga:'1回・10連（無料）'},
 {id:'film',t:'映画制作人生スロット',en:'Filmmaking Life Slots',s:'slot',url:'https://holofan5.github.io/Filmmaking-Life-Slots/',repo:'Filmmaking-Life-Slots',d:'2026.12.09',c:'#6a43d6',catch:'確率0.0005%。君は世界の頂点で撮れるか。',desc:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。助監督修行やインディーズ映画祭を経て監督デビューし、同い年の映画監督志望50,000人の頂点を目指します。',st:[['50,000人','同い年のライバル'],['20','撮れるジャンル'],['97賞','架空の映画賞']],f:['アニメーションやドキュメンタリーなど、20ジャンルから作品を撮る','助監督修行やインディーズ映画祭を経て、監督デビュー','国内・世界の興行分析と、第10弾以上も続く入場者特典','スタジオ設立と、架空の映画賞97賞','台の設定1〜6と、実績トロフィー63種','結果画像の保存と X へのシェア'],note:'登場する映画祭・映画賞・企業・作品はすべて架空です。',span:'18歳〜最長80歳',rv:'50,000人',goal:'世界の頂点（確率0.0005%）'},
 {id:'manzai',t:'漫才人生スロット',en:'Manzai Life Slot',s:'slot',url:'https://holofan5.github.io/Manzai-Life-Slot/',repo:'Manzai-Life-Slot',d:'2026.12.07',c:'#2a4fc4',catch:'生涯現役の確率 約0.1%。君は売れっ子芸人になれるか。',desc:'1回転＝1年。小学1年から芸歴50年まで、漫才師の人生をスロットで回します。ピン・コンビ・トリオから形を選び、同期10,000人の中で何位になれるかに挑みます。',st:[['10,000人','同期のライバル'],['253会場','47都道府県の架空の会場'],['70本','架空のテレビ番組']],f:['芸人の形態はピン・コンビ・トリオから選べる','担当はボケかツッコミ、芸風は漫才・コント・両刀','架空の大会24種と、架空の事務所20社','台の設定1〜6（設定6は1回プレイすると解放）','名前は空欄にすると自動で生成','結果画像の保存と X へのシェア'],note:'大会・番組・会場・事務所の名前はすべて架空です。',span:'小1〜芸歴50年',rv:'10,000人',goal:'生涯現役（約0.1%）'},
 {id:'seiyu-life',t:'声優人生スロット',en:'Voice Actor Life Slot',s:'slot',url:'https://holofan5.github.io/Seiyu-Life-Slot-Game/',repo:'Seiyu-Life-Slot-Game',d:'2026.12.07',c:'#4b39c8',catch:'生涯現役の確率 約0.5%。君は声優になれるか。',desc:'小学1年から80歳まで、1回転＝1年。スロットで育てる声優人生シミュレーションです。同い年のライバル100,000人の中で、主演やヒット作をつかみ、生涯現役を目指します。',st:[['100,000人','同い年のライバル'],['約60万','架空の作品タイトル'],['71社','架空の声優事務所']],f:['演技力・歌唱力・トーク力・ルックス・メンタル・運の6つの能力','得意な能力を1つ選ぶと、その成長が1.35倍に','主演・ヒット・覚醒・RUSH で人生が大きく動く','台の設定1〜6は毎回ランダム。結果画面で判明','集められる称号は23種','結果画像の保存と X へのシェア'],note:'作品名・事務所名はすべて架空です。',span:'小1〜80歳',rv:'100,000人',goal:'生涯現役（約0.5%）'},
@@ -515,6 +519,7 @@ const G=[
 {id:'seiyu-gacha',t:'声優ガチャ',en:'Seiyu Gacha',s:'gacha',url:'https://holofan5.github.io/Seiyu-Gacha-/',repo:'Seiyu-Gacha-',d:'2026.12.01',v:'V1.55',c:'#d01f80',catch:'実在の声優 3,149人をカードで集めよう。',desc:'実在の声優3,149人をカードで集める、無料のブラウザゲームです。声優モード・アニメ制作会社モード・PRIMEモードの3つのガチャで、図鑑とユニットの完成を目指します。',st:[['3,149人','収録している声優'],['740枚','PRIMEカード'],['489個','称号・実績']],f:['単発ガチャと10連ガチャ（10連は10枚目がSR以上確定）','人気声優が最も輝いた年を1枚にした「PRIMEカード」','アニメ制作会社545社のカードを集める制作会社モード','ユニット297組。メンバーを揃えるとユニットが完成','UR以上の天井と、ptで引けるポイント交換所','ゲーム内の「お知らせ」でアップデート情報を配信'],note:'非公式のファンゲームです。',inc:'声優 3,149人',ach:'489個',ga:'単発・10連（10枚目SR以上確定）'}
 ];
 const N=[
+{d:'2026.12.09',k:'new',g:'buzzword',t:'『流行語ガチャ2026』を公開しました',b:'2026年の流行語・ネットミームをカードで集める、無料のガチャゲームです。12カテゴリ・545種のカードを収録しています。LRの出現率は0.5%。図鑑のコンプリートと、47個の実績の解除を目指してください。'},
 {d:'2026.12.09',k:'info',t:'holofan5 Games 公式サイトをオープンしました',b:'『声優ガチャ』『雀役ガチャ 雀牌録』『声優人生スロット』『漫才人生スロット』『映画制作人生スロット』の5作品をまとめた公式サイトです。新作やアップデートの情報は、このページでお知らせします。'},
 {d:'2026.12.09',k:'new',g:'film',t:'『映画制作人生スロット』を公開しました',b:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。20ジャンルから作品を撮り、同い年の映画監督志望50,000人の頂点を目指してください。'},
 {d:'2026.12.07',k:'new',g:'manzai',t:'『漫才人生スロット』を公開しました',b:'小学1年から芸歴50年まで、漫才師の人生をスロットで回すゲームです。ピン・コンビ・トリオから形を選び、同期10,000人の中での順位を競います。'},
@@ -613,7 +618,10 @@ grid.innerHTML=G.map((g,i)=>`<article class="game${i?'':' feat'}" data-s="${g.s}
 ${i?'':`<div class="stats">${g.st.map(stat).join('')}</div>`}
 <dl class="meta"><div><dt>公開日</dt><dd>${g.d}</dd></div><div><dt>料金</dt><dd>無料</dd></div><div><dt>対応</dt><dd>スマホ・PC（ブラウザ）</dd></div></dl>
 <div class="btns"><a class="btn red" href="${g.url}" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>遊ぶ</a><button class="btn ink" type="button" data-detail="${g.id}">詳細を見る</button></div></div></article>`).join('');
-$('gameF').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;[...$('gameF').children].forEach(x=>x.setAttribute('aria-pressed',x===b));[...grid.children].forEach(a=>{a.hidden=!(k==='all'||a.dataset.s===k)})};
+$('gameF').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;[...$('gameF').children].forEach(x=>x.setAttribute('aria-pressed',x===b));[...grid.children].forEach(a=>{a.hidden=!(k==='all'||a.dataset.s===k)});fitRow()};
+/* 2列で1枚だけ余る行は、その1枚を横長にして空白を作らない */
+function fitRow(){const v=[...grid.children].filter(a=>!a.hidden&&!a.classList.contains('feat'));v.forEach(a=>a.classList.remove('wide'));if(v.length%2)v[v.length-1].classList.add('wide')}
+fitRow();
 
 /* series tables */
 $('slotT').innerHTML=G.filter(g=>g.s==='slot').map(g=>`<tr><td data-l="タイトル"><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></td><td data-l="期間" class="n">${g.span}</td><td data-l="ライバル" class="n">${g.rv}</td><td data-l="目指すもの">${g.goal}</td></tr>`).join('');
