@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>holofan5 Games 公式サイト</title>
-<meta name="claude:search" content="holofan5 Games の公式サイト。流行語ガチャ2026、声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロットの6作品を、キービジュアルのスライダー、ニュース、作品一覧と詳細、よくある質問でまとめたゲームレーベルのポータルページ。黒いステージに各作品のキービジュアルが並ぶ、ゲーム会社の公式サイト風のデザイン。">
-<meta name="description" content="holofan5 Games の公式サイト。流行語ガチャ2026、声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロット。スマホとパソコンのブラウザで、無料・登録なしですぐに遊べるゲームを公開しています。">
+<meta name="claude:search" content="holofan5 Games の公式サイト。アニメ制作人生スロット、流行語ガチャ2026、声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロットの7作品を、キービジュアルのスライダー、ニュース、作品一覧と詳細、よくある質問でまとめたゲームレーベルのポータルページ。黒いステージに各作品のキービジュアルが並ぶ、ゲーム会社の公式サイト風のデザイン。">
+<meta name="description" content="holofan5 Games の公式サイト。アニメ制作人生スロット、流行語ガチャ2026、声優ガチャ、雀役ガチャ 雀牌録、声優人生スロット、漫才人生スロット、映画制作人生スロット。スマホとパソコンのブラウザで、無料・登録なしですぐに遊べるゲームを公開しています。">
 <meta name="theme-color" content="#0b0b12">
 <!-- 公開URL：https://holofan5.github.io/holofan5-Games/ （公開先を変えたら canonical・og:url・og:image・twitter:image の4か所を書き換えてください）
      画像ファイルはすべて index.html と同じ場所に置きます（img フォルダは使いません） -->
@@ -13,16 +13,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="holofan5 Games">
 <meta property="og:title" content="holofan5 Games 公式サイト">
-<meta property="og:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。流行語ガチャ2026／声優ガチャ／雀役ガチャ／声優人生スロット／漫才人生スロット／映画制作人生スロット">
+<meta property="og:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。アニメ制作人生スロット／流行語ガチャ2026／声優ガチャ／雀役ガチャ／声優人生スロット／漫才人生スロット／映画制作人生スロット">
 <meta property="og:url" content="https://holofan5.github.io/holofan5-Games/">
-<meta property="og:image" content="https://holofan5.github.io/holofan5-Games/ogp.jpg">
+<meta property="og:image" content="https://holofan5.github.io/holofan5-Games/site-ogp.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="holofan5 Games 公式サイト">
 <meta name="twitter:description" content="スマホとPCのブラウザで、無料・登録なしですぐ遊べるゲームを公開中。">
-<meta name="twitter:image" content="https://holofan5.github.io/holofan5-Games/ogp.jpg">
+<meta name="twitter:image" content="https://holofan5.github.io/holofan5-Games/site-ogp.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,6 +96,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tag.red{background:var(--red);border-color:var(--red);color:#fff}
 .tag.dim{color:#c3c3d0;border-color:rgba(255,255,255,.3)}
 .cap h2{margin:0;font:400 clamp(26px,3.4vw,40px)/1.15 var(--disp);text-wrap:balance}
+/* 作品名は <wbr> の位置（「人生スロット」の前など）でだけ改行する */
+.cap h2,.gb h3,.db h2,.th span{word-break:keep-all;overflow-wrap:anywhere}
 h2,h3,.cap p.c,.db .c{word-break:auto-phrase}
 .cap p.c{margin:8px 0 0;color:#dcdce6;font-weight:500}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -109,16 +111,17 @@ h2,h3,.cap p.c,.db .c{word-break:auto-phrase}
 @media(hover:hover){.btn.ink:hover{background:var(--ink);color:#fff}}
 .btn svg.play{width:14px;height:14px}
 .thumbs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(6px,1.2vw,14px);margin-top:22px}
-.th{all:unset;cursor:pointer;display:block;border-radius:10px}
+.th{all:unset;cursor:pointer;display:flex;flex-direction:column;border-radius:10px}
 .th:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .th img{aspect-ratio:1200/630;object-fit:cover;width:100%;border-radius:8px;opacity:.5;transition:opacity .3s;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
 .th:hover img,.th[aria-selected=true] img{opacity:1}
-.th span{display:block;font-size:13px;font-weight:700;margin-top:8px;color:#c9c9d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.th span{display:block;font-size:13px;font-weight:700;line-height:1.35;margin:8px 0;color:#c9c9d6;word-break:keep-all;overflow-wrap:anywhere}
+.th .bar{margin-top:auto}
 .th[aria-selected=true] span{color:#fff}
 .bar{display:block;height:3px;margin-top:8px;background:rgba(255,255,255,.16);border-radius:2px;overflow:hidden}
 .bar i{display:block;height:100%;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left}
 @media(max-width:700px){.cap{grid-template-columns:minmax(0,1fr);min-height:0}.btns .btn{flex:1}.arrow{display:none}}
-@media(max-width:600px){.hero{--sw:86vw}.th span{display:none}.thumbs{gap:6px;margin-top:18px}.th img{border-radius:5px}.cap{margin-top:16px}}
+@media(max-width:600px){.hero{--sw:86vw}.th img,.th span{display:none}.th{padding:12px 0}.th .bar{margin:0;height:4px}.thumbs{gap:6px;margin-top:6px}.cap{margin-top:16px}}
 
 /* ticker */
 .tick{background:var(--bg2);border-bottom:1px solid var(--line)}
@@ -204,6 +207,7 @@ details[open] .chev{transform:rotate(180deg)}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 td{word-break:auto-phrase}
+td.kp{word-break:keep-all;overflow-wrap:anywhere}
 thead th{font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink);white-space:nowrap}
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 td a{font-weight:700;text-decoration:none}
@@ -333,14 +337,14 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
  <button class="arrow next" id="next" aria-label="次の作品"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
  <div class="hw">
   <div class="cap">
-   <div id="capTxt"><p class="tags" id="capTags"></p><h2 id="capTitle">流行語ガチャ2026</h2><p class="c" id="capCatch"></p></div>
-   <div class="btns"><a class="btn red" id="capPlay" href="https://holofan5.github.io/Buzzword-Gacha-2026/" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn line" id="capMore" type="button">作品の詳細</button></div>
+   <div id="capTxt"><p class="tags" id="capTags"></p><h2 id="capTitle">アニメ制作人生スロット</h2><p class="c" id="capCatch"></p></div>
+   <div class="btns"><a class="btn red" id="capPlay" href="https://holofan5.github.io/Anime-Production-Life-Slots/" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn line" id="capMore" type="button">作品の詳細</button></div>
   </div>
   <div class="thumbs" id="thumbs" role="tablist" aria-label="作品を選ぶ"></div>
  </div>
 </section>
 
-<div class="tick"><div class="wrap"><a href="#news" id="tick"><b>NEWS</b><time>2026.12.09</time><span>『流行語ガチャ2026』を公開しました</span></a></div></div>
+<div class="tick"><div class="wrap"><a href="#news" id="tick"><b>NEWS</b><time>2026.12.10</time><span>『アニメ制作人生スロット』を公開しました</span></a></div></div>
 
 <section class="band" id="news" aria-labelledby="newsH">
  <div class="wrap">
@@ -354,7 +358,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
 
 <section class="band games-band" id="games" aria-labelledby="gamesH">
  <div class="wrap">
-  <div class="sh"><h2 id="gamesH">GAMES</h2><p>ゲーム一覧・全6作品</p>
+  <div class="sh"><h2 id="gamesH">GAMES</h2><p>ゲーム一覧・全7作品</p>
    <div class="filters r" id="gameF"><button class="chip" aria-pressed="true" data-k="all">すべて</button><button class="chip" aria-pressed="false" data-k="slot">人生スロット</button><button class="chip" aria-pressed="false" data-k="gacha">コレクションガチャ</button></div>
   </div>
   <div class="grid" id="grid"></div>
@@ -384,7 +388,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
   <div>
    <div class="sh"><h2 id="aboutH">ABOUT</h2><p>holofan5 Games について</p></div>
    <h3>URLを開けば、すぐに遊べる。</h3>
-   <p class="lead">holofan5 Games は、holofan5 が制作するブラウザゲームのレーベルです。アプリのインストールも会員登録もいらず、スマホでもパソコンでも、開いたその場で遊べるゲームを作っています。2026年12月に『声優ガチャ』を公開し、現在は人生スロットとコレクションガチャの2シリーズ・6作品を公開しています。</p>
+   <p class="lead">holofan5 Games は、holofan5 が制作するブラウザゲームのレーベルです。アプリのインストールも会員登録もいらず、スマホでもパソコンでも、開いたその場で遊べるゲームを作っています。2026年12月に『声優ガチャ』を公開し、現在は人生スロットとコレクションガチャの2シリーズ・7作品を公開しています。</p>
    <ul class="pill">
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="8" y="3" width="14" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M13 23h4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>インストール不要</li>
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M10 10l10 10" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><text x="15" y="19.5" text-anchor="middle" font-size="12" font-weight="900" fill="#fff" font-family="sans-serif">¥</text></svg>登録・課金なし</li>
@@ -419,7 +423,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
    <circle cx="62" cy="220" r="8" fill="#e8173c"/><circle cx="478" cy="220" r="8" fill="#e8173c"/>
    <rect x="58" y="346" width="424" height="70" rx="14" fill="#1b1b26"/>
    <rect x="78" y="364" width="120" height="34" rx="8" fill="#05050a"/>
-   <text x="138" y="388" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="20" fill="#ffd36b">6 GAMES</text>
+   <text x="138" y="388" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="20" fill="#ffd36b">7 GAMES</text>
    <circle cx="268" cy="381" r="18" fill="#2b2b38"/><circle cx="268" cy="378" r="15" fill="#fff"/>
    <circle cx="322" cy="381" r="18" fill="#2b2b38"/><circle cx="322" cy="378" r="15" fill="#fff"/>
    <circle cx="376" cy="381" r="18" fill="#2b2b38"/><circle cx="376" cy="378" r="15" fill="#fff"/>
@@ -439,7 +443,7 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
     <details><summary>料金はかかりますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>すべての作品を無料で遊べます。課金要素はありません。ガチャも何度でも無料で引けます。</p></div></details>
     <details><summary>会員登録やアプリのインストールは必要ですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>どちらも不要です。各ゲームのページを開くと、すぐに遊べます。ブラウザの「ホーム画面に追加」を使うと、アプリのようにホーム画面から起動できます。</p></div></details>
     <details><summary>セーブデータはどこに保存されますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>お使いのブラウザの中（LocalStorage）に保存されます。別の端末や別のブラウザには引き継がれません。ブラウザの閲覧データやサイトデータを削除すると、記録も消えますのでご注意ください。</p></div></details>
-    <details><summary>登場する人物や作品は実在のものですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>人生スロットシリーズに登場する作品・事務所・大会・映画賞などの名前は、すべて架空のものです。『声優ガチャ』は実在の声優を、『雀役ガチャ 雀牌録』は実在の麻雀の役を、『流行語ガチャ2026』は2026年に実際に話題になった言葉を題材にした非公式のファンゲームです。</p></div></details>
+    <details><summary>登場する人物や作品は実在のものですか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>人生スロットシリーズに登場する作品・会社・大会・賞などの名前は架空のものです（作品によっては、一部の会場名や IMAX などの上映方式に実在の名前を使っています）。『声優ガチャ』は実在の声優を、『雀役ガチャ 雀牌録』は実在の麻雀の役を、『流行語ガチャ2026』は2026年に実際に話題になった言葉を題材にした非公式のファンゲームです。</p></div></details>
     <details><summary>結果をSNSでシェアできますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>全作品に X（旧Twitter）へのシェア機能があります。人生スロットシリーズでは、結果カードを画像として保存することもできます。</p></div></details>
     <details><summary>不具合を見つけたときは？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="a"><p>まずページの再読み込みをお試しください。改善しない場合は、<a href="#contact">お問い合わせ</a>の案内に沿って、端末・ブラウザ名と症状をお知らせください。</p></div></details>
    </div>
@@ -511,14 +515,17 @@ dialog::backdrop{background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
 <script>
 {
 const G=[
+{id:'anime',t:'アニメ制作人生スロット',en:'Anime Production Life Slots',s:'slot',url:'https://holofan5.github.io/Anime-Production-Life-Slots/',repo:'Anime-Production-Life-Slots',d:'2026.12.10',v:'V1.1',c:'#b8862b',catch:'興収100億か、総集編か。君は社会現象を起こせるか。',desc:'18歳でアニメ業界へ。1回転＝1年で、動画マンから監督へ、制作進行からプロデューサーへと進むスロットゲームです。テレビアニメや劇場作品を手がけ、同世代のクリエイター5,000人の中で社会現象を起こす作品を目指します。',st:[['5,000人','同世代のライバル'],['122社','架空の制作会社'],['187種','実績']],f:['「業界人生（18〜35歳）」と「一生（小1〜80歳）」の2つのモード','進路は専門学校・美大・高卒入社の3つ','画力・演出力・進行管理・人脈・体力・センスの6つの能力','テレビ放送・劇場公開・配信。週間興行ランキングと44の国と地域の海外興行','架空のアニメ賞・映画賞96賞と、ライブや原画展などのイベント','結果画像の保存と X へのシェア'],note:'登場する会社・作品・賞・興行成績・イベントはすべて架空です。',span:'18〜35歳／<br>小1〜80歳',rv:'5,000人',goal:'社会現象を<wbr>起こす作品'},
 {id:'buzzword',t:'流行語ガチャ2026',en:'Buzzword Gacha 2026',s:'gacha',url:'https://holofan5.github.io/Buzzword-Gacha-2026/',repo:'Buzzword-Gacha-2026',d:'2026.12.09',c:'#1a9cc9',catch:'2026年の流行語・ネットミーム 545種をカードで集めよう。',desc:'2026年にトレンド入りした流行語やネットミームが、カードになって出てくる無料のガチャです。社会・エンタメ・SNSミームなど12カテゴリの545種を収録し、カードごとに流行した背景や元ネタの解説が読めます。',st:[['545種','収録カード'],['12','カテゴリ'],['47個','実績']],f:['「1回引く」「10連引く」どちらも無料で何度でも','レアリティは C から LR までの7段階。LR の出現率は0.5%','SSR以上は激しい演出、LR には専用の超豪華演出','カードを押すと、流行した背景や元ネタの解説が読める','図鑑は名前検索と、レアリティ・カテゴリで絞り込み','カード画像を作って X にシェア'],note:'非公式のファンゲームです。カードの解説は2026年12月時点の報道・公開情報をもとにしています。',inc:'カード 545種',ach:'47個',ga:'1回・10連（無料）'},
-{id:'film',t:'映画制作人生スロット',en:'Filmmaking Life Slots',s:'slot',url:'https://holofan5.github.io/Filmmaking-Life-Slots/',repo:'Filmmaking-Life-Slots',d:'2026.12.09',c:'#6a43d6',catch:'確率0.0005%。君は世界の頂点で撮れるか。',desc:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。助監督修行やインディーズ映画祭を経て監督デビューし、同い年の映画監督志望50,000人の頂点を目指します。',st:[['50,000人','同い年のライバル'],['20','撮れるジャンル'],['97賞','架空の映画賞']],f:['アニメーションやドキュメンタリーなど、20ジャンルから作品を撮る','助監督修行やインディーズ映画祭を経て、監督デビュー','国内・世界の興行分析と、第10弾以上も続く入場者特典','スタジオ設立と、架空の映画賞97賞','台の設定1〜6と、実績トロフィー63種','結果画像の保存と X へのシェア'],note:'登場する映画祭・映画賞・企業・作品はすべて架空です。',span:'18歳〜最長80歳',rv:'50,000人',goal:'世界の頂点（確率0.0005%）'},
+{id:'film',t:'映画制作人生スロット',en:'Filmmaking Life Slots',s:'slot',url:'https://holofan5.github.io/Filmmaking-Life-Slots/',repo:'Filmmaking-Life-Slots',d:'2026.12.09',v:'V1.1',c:'#6a43d6',catch:'確率0.0005%。君は世界の頂点で撮れるか。',desc:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。助監督修行やインディーズ映画祭を経て監督デビューし、同い年の映画監督志望50,000人の頂点を目指します。',st:[['50,000人','同い年のライバル'],['20','撮れるジャンル'],['97賞','架空の映画賞']],f:['アニメーションやドキュメンタリーなど、20ジャンルから作品を撮る','助監督修行やインディーズ映画祭を経て、監督デビュー','週末ランキング、33種の上映フォーマット、49の国と地域の世界興行を分析','スタジオ設立と、架空の映画賞97賞','台の設定1〜6と、実績トロフィー63種','結果画像の保存と X へのシェア'],note:'登場する映画祭・映画賞・企業・作品はすべて架空です。',span:'18歳〜最長80歳',rv:'50,000人',goal:'世界の頂点（確率0.0005%）'},
 {id:'manzai',t:'漫才人生スロット',en:'Manzai Life Slot',s:'slot',url:'https://holofan5.github.io/Manzai-Life-Slot/',repo:'Manzai-Life-Slot',d:'2026.12.07',c:'#2a4fc4',catch:'生涯現役の確率 約0.1%。君は売れっ子芸人になれるか。',desc:'1回転＝1年。小学1年から芸歴50年まで、漫才師の人生をスロットで回します。ピン・コンビ・トリオから形を選び、同期10,000人の中で何位になれるかに挑みます。',st:[['10,000人','同期のライバル'],['253会場','47都道府県の架空の会場'],['70本','架空のテレビ番組']],f:['芸人の形態はピン・コンビ・トリオから選べる','担当はボケかツッコミ、芸風は漫才・コント・両刀','架空の大会24種と、架空の事務所20社','台の設定1〜6（設定6は1回プレイすると解放）','名前は空欄にすると自動で生成','結果画像の保存と X へのシェア'],note:'大会・番組・会場・事務所の名前はすべて架空です。',span:'小1〜芸歴50年',rv:'10,000人',goal:'生涯現役（約0.1%）'},
 {id:'seiyu-life',t:'声優人生スロット',en:'Voice Actor Life Slot',s:'slot',url:'https://holofan5.github.io/Seiyu-Life-Slot-Game/',repo:'Seiyu-Life-Slot-Game',d:'2026.12.07',c:'#4b39c8',catch:'生涯現役の確率 約0.5%。君は声優になれるか。',desc:'小学1年から80歳まで、1回転＝1年。スロットで育てる声優人生シミュレーションです。同い年のライバル100,000人の中で、主演やヒット作をつかみ、生涯現役を目指します。',st:[['100,000人','同い年のライバル'],['約60万','架空の作品タイトル'],['71社','架空の声優事務所']],f:['演技力・歌唱力・トーク力・ルックス・メンタル・運の6つの能力','得意な能力を1つ選ぶと、その成長が1.35倍に','主演・ヒット・覚醒・RUSH で人生が大きく動く','台の設定1〜6は毎回ランダム。結果画面で判明','集められる称号は23種','結果画像の保存と X へのシェア'],note:'作品名・事務所名はすべて架空です。',span:'小1〜80歳',rv:'100,000人',goal:'生涯現役（約0.5%）'},
 {id:'jyanyaku',t:'雀役ガチャ 雀牌録',en:'Jyanyaku Gacha',s:'gacha',url:'https://holofan5.github.io/Jyanyaku-gacha/',repo:'Jyanyaku-gacha',d:'2026.12.05',c:'#0f8a55',catch:'麻雀の役 1,215種を、卓からツモって集めよう。',desc:'深緑の麻雀卓から「役札」をツモる、無料のカード収集ゲームです。通常役・ローカル役から、中国麻雀・台湾麻雀など各地の役まで、読み・解説・牌姿つきで収録しています。',st:[['1,215種','収録している役札'],['15段階','マイナス役を含むレア度'],['126種','実績']],f:['「1回引く」「10連引く」どちらも無料で何度でも','レア度は C から XR まで。チョンボや包を札にした「マイナス役」も','札ごとに読み・短い解説・サンプル牌姿','1枚ツモるごとに1pt。ポイント交換所で確定ツモ','隠し実績を含む126種の実績','ツモ結果や図鑑の達成率を X でシェア'],note:'非公式のファンゲームです。翻数や成立条件は、ルールや地域によって異なる場合があります。',inc:'役札 1,215種',ach:'126種',ga:'1回・10連（無料）'},
 {id:'seiyu-gacha',t:'声優ガチャ',en:'Seiyu Gacha',s:'gacha',url:'https://holofan5.github.io/Seiyu-Gacha-/',repo:'Seiyu-Gacha-',d:'2026.12.01',v:'V1.55',c:'#d01f80',catch:'実在の声優 3,149人をカードで集めよう。',desc:'実在の声優3,149人をカードで集める、無料のブラウザゲームです。声優モード・アニメ制作会社モード・PRIMEモードの3つのガチャで、図鑑とユニットの完成を目指します。',st:[['3,149人','収録している声優'],['740枚','PRIMEカード'],['489個','称号・実績']],f:['単発ガチャと10連ガチャ（10連は10枚目がSR以上確定）','人気声優が最も輝いた年を1枚にした「PRIMEカード」','アニメ制作会社545社のカードを集める制作会社モード','ユニット297組。メンバーを揃えるとユニットが完成','UR以上の天井と、ptで引けるポイント交換所','ゲーム内の「お知らせ」でアップデート情報を配信'],note:'非公式のファンゲームです。',inc:'声優 3,149人',ach:'489個',ga:'単発・10連（10枚目SR以上確定）'}
 ];
 const N=[
+{d:'2026.12.10',k:'new',g:'anime',t:'『アニメ制作人生スロット』を公開しました',b:'18歳でアニメ業界に入り、1回転＝1年で、動画マンから監督へ、制作進行からプロデューサーへと進むスロットゲームです。同世代のクリエイター5,000人の中で、興収100億円の社会現象を目指してください。'},
+{d:'2026.12.10',k:'up',g:'film',t:'『映画制作人生スロット』ver.1.1 アップデートを公開しました',b:'興行収入まわりを中心に、より本物の映画興行に近づけました。北米・韓国・台湾など主要10の国と地域の週ごとの興行データと、全世界興収の推移グラフを追加。上映フォーマットは25種から33種に増え、大ヒット作は1年以上のロングランもあります。変更点はゲーム内の「お知らせ」で確認できます。'},
 {d:'2026.12.09',k:'new',g:'buzzword',t:'『流行語ガチャ2026』を公開しました',b:'2026年の流行語・ネットミームをカードで集める、無料のガチャゲームです。12カテゴリ・545種のカードを収録しています。LRの出現率は0.5%。図鑑のコンプリートと、47個の実績の解除を目指してください。'},
 {d:'2026.12.09',k:'info',t:'holofan5 Games 公式サイトをオープンしました',b:'『声優ガチャ』『雀役ガチャ 雀牌録』『声優人生スロット』『漫才人生スロット』『映画制作人生スロット』の5作品をまとめた公式サイトです。新作やアップデートの情報は、このページでお知らせします。'},
 {d:'2026.12.09',k:'new',g:'film',t:'『映画制作人生スロット』を公開しました',b:'18歳から最長80歳まで、1回転＝1年で映画監督の人生を歩むスロットゲームです。20ジャンルから作品を撮り、同い年の映画監督志望50,000人の頂点を目指してください。'},
@@ -537,6 +544,7 @@ const SN={slot:'人生スロット',gacha:'コレクションガチャ'};
 const NEWEST=G[0].id;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
+const wb=s=>esc(s).replace('人生スロット','<wbr>人生スロット').replace(/(\d{4})$/,'<wbr>$1');
 const ext='<svg class="ext" aria-hidden="true"><use href="#i-ext"/></svg>';
 const chev='<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg>';
 const byId=id=>G.find(g=>g.id===id);
@@ -546,14 +554,14 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* carousel */
 const kv=$('kv'),thumbs=$('thumbs'),hero=document.querySelector('.hero');
 kv.innerHTML=G.map((g,i)=>`<a class="slide${i?'':' on'}" href="${g.url}" target="_blank" rel="noopener" data-i="${i}" aria-label="${esc(g.t)}を遊ぶ（新しいタブで開きます）"><img src="kv-${g.id}.jpg" alt="${esc(g.t)} キービジュアル" width="1200" height="630">${g.id===NEWEST?'<span class="new">NEW</span>':''}</a>`).join('');
-thumbs.innerHTML=G.map((g,i)=>`<button class="th" role="tab" aria-selected="${i?'false':'true'}" data-i="${i}" aria-label="${esc(g.t)}"><img src="kv-${g.id}.jpg" alt=""><span>${esc(g.t)}</span><em class="bar"><i></i></em></button>`).join('');
+thumbs.innerHTML=G.map((g,i)=>`<button class="th" role="tab" aria-selected="${i?'false':'true'}" data-i="${i}" aria-label="${esc(g.t)}"><img src="kv-${g.id}.jpg" alt=""><span>${wb(g.t)}</span><em class="bar"><i></i></em></button>`).join('');
 const slides=[...kv.children],ths=[...thumbs.children];
 let cur=-1,el=0,last=0,hold=0,lockU=0,hovered=false,visible=true;
 const DUR=6500;
 function fillCap(i){
  const g=G[i];
  $('capTags').innerHTML=(g.id===NEWEST?'<span class="tag red">NEW</span>':'')+`<span class="tag dim">${SN[g.s]}</span><span class="tag dim">${g.d} 公開</span><span class="tag dim">無料・スマホ／PC</span>`;
- $('capTitle').textContent=g.t;
+ $('capTitle').innerHTML=wb(g.t);
  $('capCatch').textContent=g.catch;
  $('capPlay').href=g.url;
 }
@@ -613,7 +621,7 @@ const grid=$('grid');
 grid.innerHTML=G.map((g,i)=>`<article class="game${i?'':' feat'}" data-s="${g.s}" aria-labelledby="g-${g.id}">
 <a class="gimg" href="${g.url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${i?'':`<img class="bk" src="kv-${g.id}.jpg" alt="">`}<img class="main" src="kv-${g.id}.jpg" alt="" width="1200" height="630">${g.id===NEWEST?'<span class="new">NEW</span>':''}</a>
 <div class="gb"><p class="tags"><span class="tag">${SN[g.s]}</span>${g.v?`<span class="tag">${g.v}</span>`:''}</p>
-<h3 id="g-${g.id}">${esc(g.t)}<small>${esc(g.en)}</small></h3>
+<h3 id="g-${g.id}">${wb(g.t)}<small>${esc(g.en)}</small></h3>
 <p>${esc(i?g.catch:g.desc)}</p>
 ${i?'':`<div class="stats">${g.st.map(stat).join('')}</div>`}
 <dl class="meta"><div><dt>公開日</dt><dd>${g.d}</dd></div><div><dt>料金</dt><dd>無料</dd></div><div><dt>対応</dt><dd>スマホ・PC（ブラウザ）</dd></div></dl>
@@ -624,7 +632,7 @@ function fitRow(){const v=[...grid.children].filter(a=>!a.hidden&&!a.classList.c
 fitRow();
 
 /* series tables */
-$('slotT').innerHTML=G.filter(g=>g.s==='slot').map(g=>`<tr><td data-l="タイトル"><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></td><td data-l="期間" class="n">${g.span}</td><td data-l="ライバル" class="n">${g.rv}</td><td data-l="目指すもの">${g.goal}</td></tr>`).join('');
+$('slotT').innerHTML=G.filter(g=>g.s==='slot').map(g=>`<tr><td data-l="タイトル"><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></td><td data-l="期間" class="n">${g.span}</td><td data-l="ライバル" class="n">${g.rv}</td><td data-l="目指すもの" class="kp">${g.goal.replace(/（/g,'<wbr>（')}</td></tr>`).join('');
 $('gachaT').innerHTML=G.filter(g=>g.s==='gacha').map(g=>`<tr><td data-l="タイトル"><a href="${g.url}" target="_blank" rel="noopener">${esc(g.t)}</a></td><td data-l="収録" class="n">${g.inc}</td><td data-l="実績" class="n">${g.ach}</td><td data-l="ガチャ">${g.ga}</td></tr>`).join('');
 
 /* contact + footer */
@@ -640,21 +648,24 @@ function openGame(id){
  dlg.className='';
  dlg.innerHTML=`${xBtn}<div class="dk"><img src="kv-${g.id}.jpg" alt="${esc(g.t)} キービジュアル" width="1200" height="630"></div><div class="db">
 <p class="tags">${g.id===NEWEST?'<span class="tag red" style="color:#fff">NEW</span>':''}<span class="tag">${SN[g.s]}</span><span class="tag">${g.d} 公開</span>${g.v?`<span class="tag">${g.v}</span>`:''}<span class="tag">無料</span></p>
-<h2 id="dT">${esc(g.t)}<small>${esc(g.en)}</small></h2>
+<h2 id="dT">${wb(g.t)}<small>${esc(g.en)}</small></h2>
 <p class="c">${esc(g.catch)}</p><p style="margin:0">${esc(g.desc)}</p>
 <div class="dgrid"><div><div class="stats">${g.st.map(stat).join('')}</div>
 <ul class="feat-list" style="margin-top:20px">${g.f.map(x=>`<li><svg aria-hidden="true"><use href="#i-check"/></svg>${esc(x)}</li>`).join('')}</ul></div>
 <div class="shots" style="margin-top:0"><figure><img src="sp-${g.id}.jpg" alt="${esc(g.t)} スマートフォンでの画面" width="585" height="996"><figcaption>スマートフォン</figcaption></figure><figure><img src="pc-${g.id}.jpg" alt="${esc(g.t)} パソコンでの画面" width="1200" height="750"><figcaption>パソコン</figcaption></figure></div></div>
 <div class="dfoot"><a class="btn red" href="${g.url}" target="_blank" rel="noopener"><svg class="play" aria-hidden="true"><use href="#i-play"/></svg>今すぐ遊ぶ</a><button class="btn ink" type="button" data-close>閉じる</button><p class="note">${esc(g.note)}<br><code>${g.url}</code></p></div></div>`;
- show();setHash('game-'+id);
+ show('game-'+id);
 }
-function openDoc(k){const t=$('t-'+k);if(!t)return;dlg.className='doc';dlg.innerHTML=xBtn+'<div class="db" style="max-width:760px">'+t.innerHTML+'</div>';show();setHash(k)}
-function show(){if(!dlg.open){dlg.showModal()}dlg.focus({preventScroll:true});dlg.scrollTop=0;document.documentElement.classList.add('lock')}
-dlg.addEventListener('close',()=>{document.documentElement.classList.remove('lock');if(/^#(game-|privacy|terms)/.test(location.hash))setHash('')});
+function openDoc(k){const t=$('t-'+k);if(!t)return;dlg.className='doc';dlg.innerHTML=xBtn+'<div class="db" style="max-width:760px">'+t.innerHTML+'</div>';show(k)}
+/* 開くときに履歴を1つ積む：スマホの「戻る」で画面を閉じられるように（サイトから離れない） */
+let fromUrl=false;
+function show(h){if(!dlg.open){dlg.showModal();if(fromUrl)setHash(h);else try{history.pushState({dlg:1},'','#'+h)}catch(e){setHash(h)}}else setHash(h);dlg.focus({preventScroll:true});dlg.scrollTop=0;document.documentElement.classList.add('lock')}
+dlg.addEventListener('close',()=>{document.documentElement.classList.remove('lock');if(history.state&&history.state.dlg)history.back();else if(/^#(game-|privacy|terms)/.test(location.hash))setHash('')});
+addEventListener('popstate',()=>{if(dlg.open&&!(history.state&&history.state.dlg))dlg.close()});
 dlg.addEventListener('click',e=>{if(e.target.closest('[data-close]')){dlg.close();return}if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});
 document.addEventListener('click',e=>{const d=e.target.closest('[data-detail]');if(d){openGame(d.dataset.detail);return}const p=e.target.closest('[data-doc]');if(p)openDoc(p.dataset.doc)});
 $('capMore').onclick=()=>openGame(G[cur].id);
-function route(){const h=location.hash.slice(1);if(h.startsWith('game-'))openGame(h.slice(5));else if(h==='privacy'||h==='terms')openDoc(h)}
+function route(){const h=location.hash.slice(1);fromUrl=true;if(h.startsWith('game-'))openGame(h.slice(5));else if(h==='privacy'||h==='terms')openDoc(h);else if(dlg.open)dlg.close();fromUrl=false}
 addEventListener('hashchange',route);route();
 
 /* images: retry once, then a placeholder in place of a broken icon */
